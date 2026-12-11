@@ -1,7 +1,7 @@
 # Anicca
 This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 ## Result
-![Relative date](https://img.shields.io/date/1796892157?label=Updated)
+![Relative date](https://img.shields.io/date/1796955054?label=Updated)
 | Package | Repo Version | New Version | Category | Warnings |
 |---------|--------------|-------------|------|----------|
 |a2ps|4.15.7|4.15.8|app-doc|Compliance mode enabled, was '4.15.8'|
@@ -37,7 +37,17 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |aiohttp|3.14.3|3.14.5|lang-python|Compliance mode enabled, was '3.14.5'|
 |aioquic|1.3.0|1.9.3|lang-python|Compliance mode enabled, was '1.9.3'|
 |akode|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
+|akonadi|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|akonadi-calendar|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|akonadi-calendar-tools|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|akonadi-contacts|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|akonadi-import-wizard|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|akonadi-mime|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|akonadi-search|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|akonadiconsole|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|akregator|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |alembic|1.8.11|1.8.12|runtime-creativity|Compliance mode enabled, was '1.8.12'|
+|alligator|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |alsa-lib+32|1.2.15.3|1.2.16.1|runtime-optenv32|Compliance mode enabled, was '1.2.16.1'|
 |alsa-ucm-conf-asahi|8|10|runtime-multimedia|Compliance mode enabled, was '10'|
 |amarok-trinity|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
@@ -45,13 +55,16 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |amo|0.6.1|0.6.2|app-admin|Compliance mode enabled, was '0.6.2'|
 |amtk|5.5.1|5.6.1|desktop-gnome|Compliance mode enabled, was '5.6.1'|
 |amule|3.0.1|3.2.0|app-web|Compliance mode enabled, was '3.2.0'|
+|analitza|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |ananicy-rules|1.1.40|1.1.50|runtime-data|Compliance mode enabled, was '1.1.50'|
 |android-platform-tools|37.0.0p1|37.0.1|app-devices|Compliance mode enabled, was '37.0.1'|
+|angelfish|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |angie|1.12.0|1.12.6|app-web|Compliance mode enabled, was '1.12.6'|
 |anki|26.08.1|26.11|app-productivity|Compliance mode enabled, was '26.11'|
 |annotations|0.2<br>+git20240216|0.2|app-devel|Compliance mode enabled, was '0.2'|
 |ansible|14.4.0|2.22.1|app-admin|Compliance mode enabled, was '2.22.1'<br>Possible downgrade from the current version (14.4.0 -> 2.22.1)|
 |ansible-core|2.21.4|2.22.1|app-admin|Compliance mode enabled, was '2.22.1'|
+|anubis|1.28.2|1.29.0|app-web|Compliance mode enabled, was '1.29.0'|
 |anyio|4.14.2|4.16.0|lang-python|Compliance mode enabled, was '4.16.0'|
 |aom|3.15.2|3.15.3|runtime-multimedia|Compliance mode enabled, was '3.15.3'|
 |aosc-community-wallpapers-extras-2023|2023.10.1|2026.06.2|desktop-themes|Compliance mode enabled, was '2026.06.2'|
@@ -59,7 +72,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |aosc-media-writer|0.4.4|5.2.8|app-utils|Compliance mode enabled, was '5.2.8'|
 |apache-ant|1.10.15|1.10.18|lang-java|Compliance mode enabled, was '1.10.18'|
 |apache-arrow|25.0.0|26.0.1|runtime-database|Compliance mode enabled, was '26.0.1'|
-|apache-maven|3.9.9|3.10.2|lang-java|Compliance mode enabled, was '3.10.2'|
+|apache-maven|3.9.9|3.10.3|lang-java|Compliance mode enabled, was '3.10.3'|
 |apicula|0.14|0.36|app-electronics|Compliance mode enabled, was '0.36'|
 |apparmor|4.1.1|5.0.2|app-admin|Compliance mode enabled, was '5.0.2'|
 |appstream|1.1.2|1.2.3|app-admin|Compliance mode enabled, was '1.2.3'|
@@ -72,12 +85,15 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |arcanist|2025.51|2026.27|app-devel|Compliance mode enabled, was '2026.27'|
 |arch-install-scripts|31|32|app-utils|Compliance mode enabled, was '32'|
 |arduino-avr-core|1.8.3|1.8.8|app-devel|Compliance mode enabled, was '1.8.8'|
-|argcomplete|3.7.0|3.8.0|lang-python|Compliance mode enabled, was '3.8.0'|
+|argcomplete|3.7.0|3.9.1|lang-python|Compliance mode enabled, was '3.9.1'|
 |argparse-manpage|4.7|4.8|lang-python|Compliance mode enabled, was '4.8'|
 |argyllcms|3.4.1|3.5.0|app-imaging|Compliance mode enabled, was '3.5.0'|
 |aria2-next|3.0.9|3.1.4|app-web|Compliance mode enabled, was '3.1.4'|
+|arianna|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|ark|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |arpack-ng|3.8.0|3.9.1|app-scientific|Compliance mode enabled, was '3.9.1'|
 |arping|2.26|2.29|app-network|Compliance mode enabled, was '2.29'|
+|artikulate|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |arts|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
 |asahi-common|20250713<br>+git20260614|20250713|runtime-admin|Compliance mode enabled, was '20250713'|
 |asahi-fwextract|0.7.9|0.9.2|app-utils|Compliance mode enabled, was '0.9.2'|
@@ -101,7 +117,8 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |atuin|18.10.0|18.27.0|app-utils|Compliance mode enabled, was '18.27.0'|
 |audacious|4.6.1|4.6.2|app-multimedia|Compliance mode enabled, was '4.6.2'|
 |audacity|3.7.8|4.0.2|app-creativity|Compliance mode enabled, was '4.0.2'|
-|audex|26.08.0|26.08.3|desktop-kde|Compliance mode enabled, was '26.08.3'|
+|audex|26.08.0|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|audiocd-kio|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |audiofile|0.3.6git20160829|0.3.6|runtime-multimedia|Compliance mode enabled, was '0.3.6'|
 |audit|4.0.2|4.2.2|app-admin|Compliance mode enabled, was '4.2.2'|
 |autobahn|26.7.1|26.11.2|lang-python|Compliance mode enabled, was '26.11.2'|
@@ -123,6 +140,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |babeld|1.13.1|1.14|app-network|Compliance mode enabled, was '1.14'|
 |babl|0.1.124|0.1.128|runtime-imaging|Compliance mode enabled, was '0.1.128'|
 |baloo|6.31.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
+|baloo-widgets|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |balz|1.20|9.99|app-utils|Compliance mode enabled, was '9.99'|
 |bandwhich|0.23.0|0.23.1|app-network|Compliance mode enabled, was '0.23.1'|
 |baobab|49.1|50.0|desktop-gnome|Compliance mode enabled, was '50.0'|
@@ -146,10 +164,13 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |binutils+32|2.46.0|2.47|runtime-optenv32|Compliance mode enabled, was '2.47'|
 |binutils+w64|2.46.0|2.47|runtime-optenvw64|Compliance mode enabled, was '2.47'|
 |bird|2.20.0|3.4.1|app-network|Compliance mode enabled, was '3.4.1'|
+|bitwarden|2026.11.0|2026.11.1|app-utils|Compliance mode enabled, was '2026.11.1'|
 |black-hole-solver|1.10.1|1.14.0|runtime-games|Compliance mode enabled, was '1.14.0'|
 |blastem|0.6.2|1.0.0|app-games|Compliance mode enabled, was '1.0.0'|
 |blender|5.2.0|5.3.1|app-creativity|Compliance mode enabled, was '5.3.1'|
+|blinken|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |blis|2.0|2.1|app-scientific|Compliance mode enabled, was '2.1'|
+|bluecurve|3.1.0|3.1.1|desktop-themes|Compliance mode enabled, was '3.1.1'|
 |bluedevil|6.7.6|6.8.4|desktop-kde|Compliance mode enabled, was '6.8.4'|
 |bluez|5.87|5.88|app-devices|Compliance mode enabled, was '5.88'|
 |bluez-alsa|4.1.1|5.0.0|app-multimedia|Compliance mode enabled, was '5.0.0'|
@@ -158,10 +179,12 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |bochs|3.0|3.1|app-emulation|Compliance mode enabled, was '3.1'|
 |boinc|8.2.13|8.2.15|app-scientific|Compliance mode enabled, was '8.2.15'|
 |bolt|0.9.10|0.9.11|app-admin|Compliance mode enabled, was '0.9.11'|
+|bomber|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |boost|1.91.0|1.92.0|runtime-common|Compliance mode enabled, was '1.92.0'|
 |botan|3.12.0|3.14.1|runtime-cryptography|Compliance mode enabled, was '3.14.1'|
-|boto3|1.43.62|1.44.22|lang-python|Compliance mode enabled, was '1.44.22'|
-|botocore|1.43.62|1.44.22|lang-python|Compliance mode enabled, was '1.44.22'|
+|boto3|1.43.62|1.44.23|lang-python|Compliance mode enabled, was '1.44.23'|
+|botocore|1.43.62|1.44.23|lang-python|Compliance mode enabled, was '1.44.23'|
+|bovo|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |box64|0.4.5-1|0.4.5-2|app-emulation||
 |bpf-linker|0.11.1|18.1|app-devel|Compliance mode enabled, was '18.1'|
 |bpftrace|0.26.1|0.27.1|app-admin|Compliance mode enabled, was '0.27.1'|
@@ -184,7 +207,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |byobu|6.13|7.24|app-utils|Compliance mode enabled, was '7.24'|
 |c-ares|1.34.8|1.34.9|runtime-network|Compliance mode enabled, was '1.34.9'|
 |c-blosc|1.21.5|1.21.7|runtime-common|Compliance mode enabled, was '1.21.7'|
-|c-blosc2|3.2.1|3.9.1|runtime-common|Compliance mode enabled, was '3.9.1'|
+|c-blosc2|3.2.1|3.9.2|runtime-common|Compliance mode enabled, was '3.9.2'|
 |cabal-install|3.16.1.0|3.18.2.0|lang-haskell|Compliance mode enabled, was '3.18.2.0'|
 |cabextract|1.11|1.12|app-utils|Compliance mode enabled, was '1.12'|
 |cachecontrol|0.14.4|0.15.0|lang-python|Compliance mode enabled, was '0.15.0'|
@@ -195,11 +218,14 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |cairomm-1.16|1.18.0|1.18.1|runtime-imaging|Compliance mode enabled, was '1.18.1'|
 |cairosvg|2.9.0|2.9.1|app-imaging|Compliance mode enabled, was '2.9.1'|
 |caja|1.28.0|1.29.2|desktop-mate|Compliance mode enabled, was '1.29.2'|
+|calendarsupport|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |calf|0.90.3|0.90.9|app-multimedia|Compliance mode enabled, was '0.90.9'|
 |calibre|9.14.0|9.20.0|app-doc|Compliance mode enabled, was '9.20.0'|
 |caligula|0.4.9|0.5.0|app-utils|Compliance mode enabled, was '0.5.0'|
+|calindori|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |camlp5|8.05.02|706|lang-ocaml|Compliance mode enabled, was '706'|
 |cantarell-fonts|0.303.1|0.311|desktop-gnome|Compliance mode enabled, was '0.311'|
+|cantor|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |capnproto|1.4.0|1.6.1|runtime-common|Compliance mode enabled, was '1.6.1'|
 |capstone|5.0.3|5.0.9|app-devel|Compliance mode enabled, was '5.0.9'|
 |cargo-audit|0.22.1|0.23.0|lang-rust|Compliance mode enabled, was '0.23.0'|
@@ -212,8 +238,9 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |cbc|2.10.5|2.10.13|app-scientific|Compliance mode enabled, was '2.10.13'|
 |cbm|0.3.2|0.4|app-network|Compliance mode enabled, was '0.4'|
 |cbor2|6.1.4|6.3.0|lang-python|Compliance mode enabled, was '6.3.0'|
-|cc-switch|4.0.19|4.0.51|app-vibe|Compliance mode enabled, was '4.0.51'|
+|cc-switch|4.0.19|4.0.52|app-vibe|Compliance mode enabled, was '4.0.52'|
 |ccache|4.14|4.14.4|app-devel|Compliance mode enabled, was '4.14.4'|
+|cddlib|0.94j|0.94n|runtime-scientific|Compliance mode enabled, was '0.94n'|
 |cdecl|20161129|2.5|app-utils|Compliance mode enabled, was '2.5'<br>Possible downgrade from the current version (20161129 -> 2.5)|
 |cdrkit|1.1.11|1.1.11+5|app-multimedia|Compliance mode enabled, was '1.1.11-5'|
 |certbot|5.5.0|5.11.0|groups|Compliance mode enabled, was '5.11.0'|
@@ -280,7 +307,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |cockpit-machines|344|361|app-admin|Compliance mode enabled, was '361'|
 |cockpit-podman|117|134|app-admin|Compliance mode enabled, was '134'|
 |codeine-trinity|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
-|codex|0.170.0|0.175.0|app-vibe|Compliance mode enabled, was '0.175.0'|
+|codex|0.170.0|0.177.0|app-vibe|Compliance mode enabled, was '0.177.0'|
 |coeurl|0.3.1|0.3.2|runtime-network|Compliance mode enabled, was '0.3.2'|
 |coherent.build|0.35.2|0.42.2|lang-python|Compliance mode enabled, was '0.42.2'|
 |coinutils|2.11.4|2.11.13|app-scientific|Compliance mode enabled, was '2.11.13'|
@@ -291,6 +318,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |colcon-output|0.2.13|0.2.15|app-devel|Compliance mode enabled, was '0.2.15'|
 |colcon-package-information|0.4.0|0.4.1|app-devel|Compliance mode enabled, was '0.4.1'|
 |collectl|4.3.1|4.3.20.3|app-utils|Compliance mode enabled, was '4.3.20.3'|
+|colord-kde|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |colordiff|1.0.21|1.0.22|app-utils|Compliance mode enabled, was '1.0.22'|
 |comet|0.3.2|0.4.1|app-games|Compliance mode enabled, was '0.4.1'|
 |composer|2.10.2|2.11.4|app-devel|Compliance mode enabled, was '2.11.4'|
@@ -345,7 +373,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |croc|10.4.3|11.7.2|app-utils|Compliance mode enabled, was '11.7.2'|
 |crow-translate|2.11.1|4.1.0|app-i18n|Compliance mode enabled, was '4.1.0'|
 |crun|1.27.1|1.31|app-admin|Compliance mode enabled, was '1.31'|
-|crush|0.99.0|0.105.0|app-vibe|Compliance mode enabled, was '0.105.0'|
+|crush|0.99.0|1.0.0|app-vibe|Compliance mode enabled, was '1.0.0'|
 |cryfs|0.11.4|1.0.3|app-admin|Compliance mode enabled, was '1.0.3'|
 |cryptography|50.0.1|51.0.1|lang-python|Compliance mode enabled, was '51.0.1'|
 |cryptsetup|2.8.7|2.8.9|app-admin|Compliance mode enabled, was '2.8.9'|
@@ -414,7 +442,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |discount|3.0.0d|3.0.2.0|runtime-doc|Compliance mode enabled, was '3.0.2.0'|
 |discover|6.7.6|6.8.4|desktop-kde|Compliance mode enabled, was '6.8.4'|
 |dislocker|0.7.3|0.7.4|app-utils|Compliance mode enabled, was '0.7.4'|
-|distlib|0.4.3|0.4.4|lang-python|Compliance mode enabled, was '0.4.4'|
+|distlib|0.4.3|0.4.5|lang-python|Compliance mode enabled, was '0.4.5'|
 |distrobox|1.8.2.5|1.8.2.6|app-utils|Compliance mode enabled, was '1.8.2.6'|
 |djview4|4.12|4.12.3|app-doc|Compliance mode enabled, was '4.12.3'|
 |djvulibre|3.5.29|3.5.30|app-doc|Compliance mode enabled, was '3.5.30'|
@@ -427,11 +455,13 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |dnsdiag|2.9.1|2.10.1|app-network|Compliance mode enabled, was '2.10.1'|
 |dnspython|2.8.0|2.9.2|lang-python|Compliance mode enabled, was '2.9.2'|
 |docbook-dtd|4.5|5.2|app-doc|Compliance mode enabled, was '5.2'|
-|docker|29.9.2|29.10.1|app-containers||
+|docker|29.9.2|29.10.2|app-containers||
 |docker-buildx|0.36.1|0.39.1|app-containers|Compliance mode enabled, was '0.39.1'|
 |docker-compose|5.5.0|5.8.1|app-containers|Compliance mode enabled, was '5.8.1'|
 |docutils|0.23|0.23.1|lang-python|Compliance mode enabled, was '0.23.1'|
+|dolphin|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |dolphin-emu|2606|2609b|app-games|Compliance mode enabled, was '2609b'|
+|dolphin-plugins|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |dolphin-trinity|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
 |dos2unix|7.5.3|7.5.8|app-utils|Compliance mode enabled, was '7.5.8'|
 |dot2tex|2.11.3|2.12.0|app-doc|Compliance mode enabled, was '2.12.0'|
@@ -443,6 +473,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |dpdk|25.11.4|26.11|runtime-network|Compliance mode enabled, was '26.11'|
 |dpkg|1.23.5|1.23.12|app-admin|Compliance mode enabled, was '1.23.12'|
 |draco|1.5.7|1.5.9|runtime-display|Compliance mode enabled, was '1.5.9'|
+|dragon|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |drkonqi|6.7.6|6.8.4|desktop-kde|Compliance mode enabled, was '6.8.4'|
 |drumstick|2.10.0|2.11.2|app-creativity|Compliance mode enabled, was '2.11.2'|
 |dsda-doom|0.29.4|0.30.2|app-games|Compliance mode enabled, was '0.30.2'|
@@ -473,6 +504,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |elfutils|0.195|0.197|app-utils|Compliance mode enabled, was '0.197'|
 |elfutils+32|0.195|0.197|runtime-optenv32|Compliance mode enabled, was '0.197'|
 |elinks|0.19.1|0.20.1|app-web|Compliance mode enabled, was '0.20.1'|
+|elisa|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |elixir|1.20.5|1.21-latest|lang-erlang|Compliance mode enabled, was '1.21-latest'|
 |embree|4.4.0|4.5.0|app-imaging|Compliance mode enabled, was '4.5.0'|
 |empy|4.2|4.2.1|app-devel|Compliance mode enabled, was '4.2.1'|
@@ -484,13 +516,13 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |entrypoints|0.4|0.4.2|lang-python|Compliance mode enabled, was '0.4.2'|
 |epiphany|49.2|51.3|desktop-gnome|Compliance mode enabled, was '51.3'|
 |epson-inkjet-printer-escpr|1.8.6|1.8.9|runtime-doc|Compliance mode enabled, was '1.8.9'|
-|erlang|29.1.3|29.2|lang-erlang|Compliance mode enabled, was '29.2'|
 |espeak-ng|1.52.0<br>+git20250909|1.52.0|app-multimedia|Compliance mode enabled, was '1.52.0'|
 |et|6.2.9|7.1.1|app-network|Compliance mode enabled, was '7.1.1'|
 |ethtool|7.0|7.2|app-network|Compliance mode enabled, was '7.2'|
 |etl|1.4.5|1.5.5|runtime-common|Compliance mode enabled, was '1.5.5'|
 |ettercap|0.8.3.1|0.8.5.2|app-network|Compliance mode enabled, was '0.8.5.2'|
 |eudev+32|3.2.14|3.3.2|runtime-optenv32|Compliance mode enabled, was '3.3.2'|
+|eventviews|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |evolution|3.58.3|3.62.2|desktop-gnome|Compliance mode enabled, was '3.62.2'|
 |evolution-data-server|3.58.3|3.62.2|desktop-gnome|Compliance mode enabled, was '3.62.2'|
 |evolution-ews|3.58.3|3.62.2|desktop-gnome|Compliance mode enabled, was '3.62.2'|
@@ -508,6 +540,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |faad2|2.11.1|2.11.4|app-multimedia|Compliance mode enabled, was '2.11.4'|
 |faad2+32|2.11.1|2.11.4|runtime-optenv32|Compliance mode enabled, was '2.11.4'|
 |fakeroot|1.37|2.1.4|app-utils|Compliance mode enabled, was '2.1.4'|
+|falkon|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |fann|20190109|2.2.0|runtime-scientific|Compliance mode enabled, was '2.2.0'<br>Possible downgrade from the current version (20190109 -> 2.2.0)|
 |fantasque-sans-mono-nerd-fonts|3.4.0|3.5.1|desktop-fonts|Compliance mode enabled, was '3.5.1'|
 |fanwunming|1.007|2.100|desktop-fonts|Compliance mode enabled, was '2.100'|
@@ -517,6 +550,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |fatattr|1.0.1|1.0.1.orig|app-utils|Compliance mode enabled, was '1.0.1.orig'<br>Possible downgrade from the current version (1.0.1 -> 1.0.1.orig)|
 |fb303|2026.06.22.00|2026.12.07.00|runtime-network|Compliance mode enabled, was '2026.12.07.00'|
 |fbthrift|2026.06.22.00|2026.12.07.00|app-network|Compliance mode enabled, was '2026.12.07.00'|
+|fceux|2.8.0|2.8.1|app-games|Compliance mode enabled, was '2.8.1'|
 |fcgi|2.4.2|2.4.7|runtime-web|Compliance mode enabled, was '2.4.7'|
 |fcitx5|5.1.23|5.1.25|groups|Compliance mode enabled, was '5.1.25'|
 |fcitx5-anthy|5.1.11|5.1.12|app-i18n|Compliance mode enabled, was '5.1.12'|
@@ -542,29 +576,31 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |fend|1.5.6|1.5.9|app-utils|Compliance mode enabled, was '1.5.9'|
 |fennel|1.5.3|1.6.1|lang-lua|Compliance mode enabled, was '1.6.1'|
 |fennel-ls|0.2.1|0.2.4|lang-lua|Compliance mode enabled, was '0.2.4'|
-|fex|2611.1|2612|app-emulation|Compliance mode enabled, was '2612'|
+|fex|2611.1|2612.1|app-emulation|Compliance mode enabled, was '2612.1'|
 |ffcall|2.5|2.6|runtime-common|Compliance mode enabled, was '2.6'|
 |ffmpeg|8.1.4|9.1|app-multimedia|Compliance mode enabled, was '9.1'|
 |ffmpeg+32|8.1.4|9.1|runtime-optenv32|Compliance mode enabled, was '9.1'|
 |ffmpegthumbnailer|2.3.0|2.4.2|app-multimedia|Compliance mode enabled, was '2.4.2'|
+|ffmpegthumbs|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |ffnvcodec|12.1.14.0|13.1.15.0|runtime-multimedia|Compliance mode enabled, was '13.1.15.0'|
 |fftw+32|3.3.10|3.3.11|runtime-optenv32|Compliance mode enabled, was '3.3.11'|
 |fido2|2.2.1|2.3.0|lang-python|Compliance mode enabled, was '2.3.0'|
 |file|5.47|5.48|app-utils|Compliance mode enabled, was '5.48'|
 |file-roller|44.6|44.8|desktop-gnome|Compliance mode enabled, was '44.8'|
+|filelight|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |filelight-trinity|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
 |filezilla|3.70.6|3.60.2|app-network|Compliance mode enabled, was '3.60.2'<br>Possible downgrade from the current version (3.70.6 -> 3.60.2)|
 |fim|0.7.1|0.8-trunk|app-utils|Compliance mode enabled, was '0.8-trunk'|
 |findpython|0.8.0|0.9.0|lang-python|Compliance mode enabled, was '0.9.0'|
 |findutils|4.10.0|4.11.0|app-utils|Compliance mode enabled, was '4.11.0'|
 |fio|3.41|3.43|app-utils|Compliance mode enabled, was '3.43'|
-|firefox|161.0|162.0|app-web|Compliance mode enabled, was '162.0'|
 |firefox-esr|153.3.0esr|153.9.0|app-web|Compliance mode enabled, was '153.9.0'|
 |firehol|3.1.7|3.1.8|app-network|Compliance mode enabled, was '3.1.8'|
 |firejail|0.9.76|0.9.82.2|app-admin|Compliance mode enabled, was '0.9.82.2'|
 |firewalld|2.5.1|2.5.2|app-network|Compliance mode enabled, was '2.5.2'|
 |fizz|2026.06.22.00|2026.12.07.00|app-network|Compliance mode enabled, was '2026.12.07.00'|
 |flac+32|1.4.3|1.5.0|runtime-optenv32|Compliance mode enabled, was '1.5.0'|
+|flacon|12.0.0|13.0.2|app-multimedia|Compliance mode enabled, was '13.0.2'|
 |flake8|7.3.0|7.5.0|lang-python|Compliance mode enabled, was '7.5.0'|
 |flake8-builtins|3.0.0|3.2.0|lang-python|Compliance mode enabled, was '3.2.0'|
 |flare-engine|1.15|1.15-fdroid|app-games|Compliance mode enabled, was '1.15-fdroid'<br>Possible downgrade from the current version (1.15 -> 1.15-fdroid)|
@@ -575,7 +611,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |flatten-dict|0.5.0|0.6.0|lang-python|Compliance mode enabled, was '0.6.0'|
 |flclash|0.9.3|0.9.5|app-proxy|Compliance mode enabled, was '0.9.5'|
 |flent|2.2.0|2.3.0|app-network|Compliance mode enabled, was '2.3.0'|
-|flex|2.6.4|2.7.18|app-devel|Compliance mode enabled, was '2.7.18'|
+|flex|2.6.4|2.7.19|app-devel|Compliance mode enabled, was '2.7.19'|
 |flint|3.3.1|3.6.0|runtime-scientific|Compliance mode enabled, was '3.6.0'|
 |flit|4.0.2|4.2.0|lang-python|Compliance mode enabled, was '4.2.0'|
 |flit-core|4.0.2|4.2.0|lang-python|Compliance mode enabled, was '4.2.0'|
@@ -589,7 +625,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |fnm|1.38.1|1.39.0|lang-js|Compliance mode enabled, was '1.39.0'|
 |folly|2026.06.22.00|2026.12.07.00|runtime-common|Compliance mode enabled, was '2026.12.07.00'|
 |fonttools|4.53.1|4.69.1|desktop-fonts|Compliance mode enabled, was '4.69.1'|
-|forgejo|17.0.0|17.0.2|app-web|Compliance mode enabled, was '17.0.2'|
+|forgejo|17.0.0|17.0.3|app-web|Compliance mode enabled, was '17.0.3'|
 |fortune-mod|3.24.0|3.26.0|app-games|Compliance mode enabled, was '3.26.0'|
 |fortunes-zh|2.98|2.98.2|app-games|Compliance mode enabled, was '2.98.2'|
 |fox|1.6.59|1.6.57|runtime-desktop|Compliance mode enabled, was '1.6.57'<br>Possible downgrade from the current version (1.6.59 -> 1.6.57)|
@@ -605,7 +641,8 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |freetds|1.5.14|1.6.3|runtime-database|Compliance mode enabled, was '1.6.3'|
 |freetype|2.14.2|2.15.0|runtime-desktop|Compliance mode enabled, was '2.15.0'|
 |freetype+32|2.14.2|2.15.0|runtime-optenv32|Compliance mode enabled, was '2.15.0'|
-|frei0r-plugins|2.5.1|3.8.1|runtime-multimedia|Compliance mode enabled, was '3.8.1'|
+|frei0r-plugins|2.5.1|3.9.0|runtime-multimedia|Compliance mode enabled, was '3.9.0'|
+|fribidi|1.0.14|1.0.18|app-scientific|Compliance mode enabled, was '1.0.18'|
 |fribidi+32|1.0.14|1.0.18|runtime-optenv32|Compliance mode enabled, was '1.0.18'|
 |fricas|1.3.12|1.4.0|app-scientific|Compliance mode enabled, was '1.4.0'|
 |frp|0.71.0|0.72.0|app-proxy|Compliance mode enabled, was '0.72.0'|
@@ -653,11 +690,12 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |gfm|1.07|1.08|app-devices|Compliance mode enabled, was '1.08'|
 |gfxreconstruct|1.0.4|1.4.363.0|app-devel|Compliance mode enabled, was '1.4.363.0'|
 |ggml|0.20.0|1.2.0|runtime-scientific|Compliance mode enabled, was '1.2.0'|
-|gh|2.103.2|2.106.1|app-devel|Compliance mode enabled, was '2.106.1'|
+|gh|2.103.2|2.107.0|app-devel|Compliance mode enabled, was '2.107.0'|
 |ghc|9.14.1|9.14.2-release|lang-haskell|Compliance mode enabled, was '9.14.2-release'|
 |ghex|48.3|50.4|desktop-gnome|Compliance mode enabled, was '50.4'|
 |ghidra|12.0_build|12.2_build|app-devel||
 |ghostscript|10.07.1|10.08.1|app-doc|Compliance mode enabled, was '10.08.1'|
+|ghostwriter|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |giac|2.0.0<br>+12|1.9.0|app-scientific|Compliance mode enabled, was '1.9.0'<br>Possible downgrade from the current version (2.0.0+12 -> 1.9.0)|
 |gifsicle|1.96|1.99|app-utils|Compliance mode enabled, was '1.99'|
 |gifski|1.32.0|1.34.0|app-imaging|Compliance mode enabled, was '1.34.0'|
@@ -721,11 +759,12 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |gnustep-make|2.9.3|2.9.4|runtime-gnustep|Compliance mode enabled, was '2_9_4'|
 |go|1.27.4<br>+tools0.52.0|1.27.5|lang-golang|Compliance mode enabled, was '1.27.5'|
 |go-md2man|2.0.6|2.0.7|app-doc|Compliance mode enabled, was '2.0.7'|
+|godot|4.7.2|4.8|app-devel|Compliance mode enabled, was '4.8'|
 |goffice|0.10.48|0.10.62|runtime-productivity|Compliance mode enabled, was '0.10.62'|
 |goldendict-ng|26.11.0|1.5.1|app-i18n|Compliance mode enabled, was '1.5.1'<br>Possible downgrade from the current version (26.11.0 -> 1.5.1)|
 |gom|0.4|0.5.6|runtime-database|Compliance mode enabled, was '0.5.6'|
-|gopass|1.17.5|1.17.7|app-utils|Compliance mode enabled, was '1.17.7'|
-|goreleaser|2.18.0|2.20.5|lang-golang|Compliance mode enabled, was '2.20.5'|
+|gopass|1.17.5|1.17.8|app-utils|Compliance mode enabled, was '1.17.8'|
+|goreleaser|2.18.0|2.20.6|lang-golang|Compliance mode enabled, was '2.20.6'|
 |goverlay|1.2|2.0|app-utils|Compliance mode enabled, was '2.0'|
 |gperftools|2.13|2.19.3|app-devel|Compliance mode enabled, was '2.19.3'|
 |gpgme|2.0.1|2.3.1|runtime-cryptography|Compliance mode enabled, was '2.3.1'|
@@ -733,8 +772,11 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |gphoto2|2.5.28|2.5.32|app-imaging|Compliance mode enabled, was '2.5.32'|
 |gpodder|3.11.4|3.11.5|app-multimedia|Compliance mode enabled, was '3.11.5'|
 |gpsd|3.27.5|3.28|app-scientific|Compliance mode enabled, was '3.28'|
-|gradle|9.7.1|9.9.3|lang-java|Compliance mode enabled, was '9.9.3'|
+|gradle|9.7.1|9.9.4|lang-java|Compliance mode enabled, was '9.9.4'|
 |graftcp|0.7.4|0.11.0|app-proxy|Compliance mode enabled, was '0.11.0'|
+|granatier|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|grantlee-editor|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|grantleetheme|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |graphicsmagick|1.3.46|1.3.50|app-utils|Compliance mode enabled, was '1.3.50'|
 |graphite|1.3.14|1.3.15|runtime-imaging|Compliance mode enabled, was '1.3.15'|
 |graphviz|16.1.2|16.1.3|app-doc|Compliance mode enabled, was '16.1.3'|
@@ -751,12 +793,12 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |gsm|1.0.19|1.0.24|runtime-multimedia|Compliance mode enabled, was '1.0.24'|
 |gsm+32|1.0.19|1.0.24|runtime-optenv32|Compliance mode enabled, was '1.0.24'|
 |gsmartcontrol|1.1.3|2.0.2|app-admin|Compliance mode enabled, was '2.0.2'|
-|gsoap|2.8.124|2.8.147|runtime-network|Compliance mode enabled, was '2.8.147'|
+|gsoap|2.8.124|2.8.148|runtime-network|Compliance mode enabled, was '2.8.148'|
 |gspell|1.14.2|1.14.6|desktop-gnome|Compliance mode enabled, was '1.14.6'|
 |gssdp|1.6.4|1.6.6|runtime-network|Compliance mode enabled, was '1.6.6'|
 |gssproxy|0.9.2|0.9.3|app-network|Compliance mode enabled, was '0.9.3'|
 |gst-plugins-rs|0.15.4|0.15.4+fixup|runtime-multimedia|Compliance mode enabled, was '0.15.4+fixup'<br>Possible downgrade from the current version (0.15.4 -> 0.15.4+fixup)|
-|gstreamer|1.28.7|1.28.9|runtime-multimedia|Compliance mode enabled, was '1.28.9'|
+|gstreamer|1.28.7|1.28.10|runtime-multimedia|Compliance mode enabled, was '1.28.10'|
 |gtest|1.16.0|1.18.0|app-devel|Compliance mode enabled, was '1.18.0'|
 |gtk-3|3.24.43|3.24.52|desktop-gnome|Compliance mode enabled, was '3.24.52'|
 |gtk-doc|1.34.0|1.37.1|app-doc|Compliance mode enabled, was '1.37.1'|
@@ -779,6 +821,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |gvfs|1.58.1|1.62.0|desktop-gnome|Compliance mode enabled, was '1.62.0'|
 |gweather-locations|2025.1|2026.2|desktop-gnome|Compliance mode enabled, was '2026.2'|
 |gwenhywfar|5.12.1|5.14.4|runtime-network|Compliance mode enabled, was '5.14.4'|
+|gwenview|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |gwenview-trinity|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
 |halloy|2026.5|2026.10|app-web|Compliance mode enabled, was '2026.10'|
 |hardinfo|0.5.1<br>+git20220724|0.5.1|app-utils|Compliance mode enabled, was '0.5.1'|
@@ -824,7 +867,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |hyphen|2.8.8|2.8.10|app-i18n|Compliance mode enabled, was '2.8.10'|
 |hysteria|2.8.1|2.14.0|app-proxy|Compliance mode enabled, was '2.14.0'|
 |i2pd|2.60.0|3.0.0.1|app-web|Compliance mode enabled, was '3.0.0.1'|
-|iana-etc|20260310|20261209|runtime-data|Compliance mode enabled, was '20261209'|
+|iana-etc|20260310|20261210|runtime-data|Compliance mode enabled, was '20261210'|
 |ibm-plex-fonts|6.4.0|6.4.2|desktop-fonts|Compliance mode enabled, was '6.4.2'|
 |ibus-anthy|1.5.13|1.5.18|app-i18n|Compliance mode enabled, was '1.5.18'|
 |ibus-chewing|2.1.7|2.2.0|app-i18n|Compliance mode enabled, was '2.2.0'|
@@ -844,7 +887,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |icu+32|74.2|79.1|runtime-optenv32|Compliance mode enabled, was '79.1'|
 |id3|0.81|0.82|app-utils|Compliance mode enabled, was '0.82'|
 |identify|2.6.12|2.6.20|lang-python|Compliance mode enabled, was '2.6.20'|
-|idna|3.19|3.21|lang-python|Compliance mode enabled, was '3.21'|
+|idna|3.19|3.22|lang-python|Compliance mode enabled, was '3.22'|
 |iftop|1.0pre4|0.17|app-network|Compliance mode enabled, was '0.17'<br>Possible downgrade from the current version (1.0pre4 -> 0.17)|
 |igsc|1.3.0|1.4.2|runtime-devices|Compliance mode enabled, was '1.4.2'|
 |iio-sensor-proxy|3.5|3.9|app-utils|Compliance mode enabled, was '3.9'|
@@ -855,6 +898,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |immer|0.8.1|0.9.1|runtime-common|Compliance mode enabled, was '0.9.1'|
 |importlib-metadata|9.0.0|10.2.0|lang-python|Compliance mode enabled, was '10.2.0'|
 |imwheel|1.0.0pre12|0.9.9|app-utils|Compliance mode enabled, was '0.9.9'<br>Possible downgrade from the current version (1.0.0pre12 -> 0.9.9)|
+|incidenceeditor|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |incus-ui-canonical|0.18.2|0.23.1.2|app-containers|Compliance mode enabled, was '0.23.1.2'|
 |iniconfig|2.3.0|2.3.1|lang-python|Compliance mode enabled, was '2.3.1'|
 |inih|60|63|app-devel|Compliance mode enabled, was '63'|
@@ -878,6 +922,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |ipy|1.01|1.2|lang-python|Compliance mode enabled, was '1.2'|
 |irrlicht|1.8.4|1.8.5|runtime-games|Compliance mode enabled, was '1.8.5'|
 |iso-codes|4.19.0|4.20.1|runtime-data|Compliance mode enabled, was '4.20.1'|
+|itinerary|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |ixion|0.20.0|0.21.0|runtime-scientific|Compliance mode enabled, was '0.21.0'|
 |j4-dmenu-desktop|2.17|3.2|app-utils|Compliance mode enabled, was '3.2'|
 |jansson|2.14|2.15.1|runtime-common|Compliance mode enabled, was '2.15.1'|
@@ -902,17 +947,35 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |jsonpointer|3.1.1|3.12|lang-python|Compliance mode enabled, was '3.12'|
 |jsonrpc-glib|3.42.0|3.44.2|runtime-common|Compliance mode enabled, was '3.44.2'|
 |jujutsu|0.47.1|0.48.0|app-vcs|Compliance mode enabled, was '0.48.0'|
+|juk|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |jxrlib|0.2.4|1.4.8|runtime-imaging|Compliance mode enabled, was '1.4.8'|
+|k3b|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |k3b-trinity|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
 |k9copy-trinity|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
+|kaccounts-integration|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|kaccounts-providers|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |kactivities-5|5.116.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
 |kactivitymanagerd|6.7.6|6.8.4|desktop-kde|Compliance mode enabled, was '6.8.4'|
+|kaddressbook|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |kaffeine-trinity|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
+|kajongg|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|kalarm|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|kalgebra|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|kalk|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|kalzium|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|kamera|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|kamoso|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|kanagram|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |kapidox|6.31.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
+|kapman|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|kapptemplate|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |karchive|6.31.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
 |karchive-5|5.116.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
 |kasablanca-trinity|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
+|kasts|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |katapult-trinity|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
+|kate|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|katomic|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |kauth|6.31.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
 |kauth-5|5.116.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
 |kbarcode-trinity|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
@@ -920,16 +983,27 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |kbfx-trinity|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
 |kbibtex-trinity|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
 |kbiff-trinity|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
+|kblackbox|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|kblocks|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |kbookmarks|6.31.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
 |kbookmarks-5|5.116.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
 |kbookreader-trinity|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
+|kbounce|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|kbreakout|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|kbruch|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|kcachegrind|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|kcalc|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |kcalendarcore|6.31.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
+|kcalutils|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|kcharselect|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |kchmviewer-trinity|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
+|kclock|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |kcmautostart-trinity|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
 |kcmutils|6.31.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
 |kcmutils-5|5.116.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
 |kcodecs|6.31.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
 |kcodecs-5|5.116.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
+|kcolorchooser|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |kcolorscheme|6.31.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
 |kcompletion|6.31.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
 |kcompletion-5|5.116.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
@@ -944,21 +1018,42 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |kcpuload-trinity|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
 |kcrash|6.31.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
 |kcrash-5|5.116.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
+|kcron|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |kdav|6.31.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
 |kdbg-trinity|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
 |kdbusaddons|6.31.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
 |kdbusaddons-5|5.116.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
 |kdbusnotification-trinity|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
 |kddockwidgets|2.4.0|2.5.1|runtime-desktop|Compliance mode enabled, was '2.5.1'|
+|kde-cli-tools|6.7.6|6.8.4|desktop-kde|Compliance mode enabled, was '6.8.4'|
+|kde-dev-scripts|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|kde-dev-utils|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|kde-gtk-config|6.7.6|6.8.4|desktop-kde|Compliance mode enabled, was '6.8.4'|
+|kde-inotify-survey|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|kdebugsettings|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |kdeclarative|6.31.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
 |kdeclarative-5|5.116.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
+|kdeconnect|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |kdecoration|6.7.6|6.8.4|desktop-kde|Compliance mode enabled, was '6.8.4'|
 |kded|6.31.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
 |kded-5|5.116.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
+|kdeedu-data|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|kdegraphics-mobipocket|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|kdegraphics-thumbnailers|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|kdenetwork-filesharing|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|kdenlive|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|kdepim-addons|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|kdepim-runtime|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |kdeplasma-addons|6.7.6|6.8.4|desktop-kde|Compliance mode enabled, was '6.8.4'|
 |kdesu|6.31.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
 |kdesu-5|5.116.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
+|kdev-php|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|kdev-python|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|kdevelop|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |kdevelop-pg-qt|2.3.0|2.4.0|desktop-kde|Compliance mode enabled, was '2.4.0'|
+|kdf|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|kdialog|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|kdiamond|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |kdiff3-trinity|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
 |kdirstat-trinity|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
 |kdnssd|6.31.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
@@ -968,20 +1063,30 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |kdsingleapplication|1.2.0|1.2.1|runtime-desktop|Compliance mode enabled, was '1.2.1'|
 |kdsme|1.2.8|2.3.1|app-devel|Compliance mode enabled, was '2.3.1'|
 |kdsoap|2.2.0|2.3.0|runtime-network|Compliance mode enabled, was '2.3.0'|
+|keditbookmarks|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |keep-trinity|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
 |kernel-tools|7.1.13|7.3|app-admin|Compliance mode enabled, was '7.3'|
 |keximdb-trinity|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
 |keyd|2.5.0|2.6.0|app-utils|Compliance mode enabled, was '2.6.0'|
+|keysmith|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |keystoneauth1|5.15.0|5.20.0|lang-python|Compliance mode enabled, was '5.20.0'|
 |kfilemetadata|6.31.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
-|kfloppy|23.04.3|26.08.3|desktop-kde|Compliance mode enabled, was '26.08.3'|
+|kfind|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|kfloppy|23.04.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|kfourinline|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |kgamma|6.7.6|6.8.4|desktop-kde|Compliance mode enabled, was '6.8.4'|
+|kgeography|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|kget|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |kglobalaccel|6.31.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
 |kglobalaccel-5|5.116.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
 |kglobalacceld|6.7.6|6.8.4|desktop-kde|Compliance mode enabled, was '6.8.4'|
+|kgoldrunner|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|kgpg|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |kgtk-qt3-trinity|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
 |kguiaddons|6.31.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
 |kguiaddons-5|5.116.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
+|khangman|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|khelpcenter|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |kholidays|6.31.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
 |ki18n|6.31.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
 |ki18n-5|5.116.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
@@ -989,43 +1094,78 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |kiconthemes|6.31.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
 |kiconthemes-5|5.116.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
 |kid3|3.9.7|3.10.2|app-multimedia|Compliance mode enabled, was '3.10.2'|
+|kidentitymanagement|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |kidletime|6.31.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
+|kig|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|kigo|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |kile|3.0b4|2.1.3|desktop-kde|Compliance mode enabled, was '2.1.3'<br>Possible downgrade from the current version (3.0b4 -> 2.1.3)|
 |kile-trinity|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
+|killbots|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |kima-trinity|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
 |kimageannotator|0.7.1|0.7.2|desktop-kde|Compliance mode enabled, was '0.7.2'|
 |kimageformats|6.31.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
+|kimagemapeditor|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|kimap|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |kinfocenter|6.7.6|6.8.4|desktop-kde|Compliance mode enabled, was '6.8.4'|
 |kinit-5|5.116.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
 |kio|6.31.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
 |kio-5|5.116.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
+|kio-admin|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|kio-extras|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|kio-gdrive|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|kio-zeroconf|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |kiosktool-trinity|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
 |kirigami|6.31.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
 |kirigami-addons|1.16.0|1.16.2|desktop-kde|Compliance mode enabled, was '1.16.2'|
 |kirigami-app-components|1.0.2|1.1.1|desktop-kde|Compliance mode enabled, was '1.1.1'|
+|kirigami-gallery|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |kirigami2-5|5.116.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
+|kiriki|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |kitemmodels|6.31.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
 |kitemmodels-5|5.116.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
 |kitemviews|6.31.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
 |kitemviews-5|5.116.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
+|kiten|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|kitinerary|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |kiwisolver|1.5.0|1.5.1|lang-python|Compliance mode enabled, was '1.5.1'|
 |kjobwidgets|6.31.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
 |kjobwidgets-5|5.116.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
+|kjournald|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|kjumpingcube|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |kkbswitch-trinity|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
 |klamav-trinity|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
 |klcddimmer-trinity|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
+|kldap|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|kleopatra|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|klettres|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|klickety|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|klines|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|kmag|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|kmahjongg|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|kmail|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|kmail-account-wizard|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|kmailtransport|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|kmbox|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |kmenuedit|6.7.6|6.8.4|desktop-kde|Compliance mode enabled, was '6.8.4'|
-|kmime|6.31.0|26.08.3|desktop-kde|Compliance mode enabled, was '26.08.3'|
+|kmime|6.31.0|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|kmines|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|kmix|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |kmod|34.2|34.4|app-admin|Compliance mode enabled, was '34.4'|
+|kmousetool|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|kmouth|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |kmplayer-trinity|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
+|kmplot|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |kmscon|9.3.1|10.1.3|app-utils|Compliance mode enabled, was '10.1.3'|
 |kmyfirewall-trinity|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
 |kmymoney-trinity|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
+|knavalbattle|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |knemo-trinity|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
 |knetload-trinity|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
 |knetstats-trinity|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
+|knetwalk|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |knewstuff|6.31.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
 |knewstuff-5|5.116.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
+|knights|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |knights-trinity|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
 |knighttime|6.7.6|6.8.4|desktop-kde|Compliance mode enabled, was '6.8.4'|
 |knmap-trinity|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
@@ -1041,33 +1181,61 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |kodi-pvr-iptvsimple|21.10.2|23.0.2-q|app-multimedia|Compliance mode enabled, was '23.0.2-Q'|
 |koffice-trinity|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
 |koi|0.6|0.7|desktop-kde|Compliance mode enabled, was '0.7'|
+|koko|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|kolf|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|kollision|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|kolourpaint|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|kompare|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |kompose-trinity|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
+|kongress|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|konqueror|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|konquest|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|konsole|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|kontact|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|kontactinterface|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|kontrast|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|konversation|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |konversation-trinity|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
 |kooldock-trinity|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
+|kopeninghours|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |kopete-otr-trinity|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
+|korganizer|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|kosmindoormap|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |kpackage|6.31.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
 |kpackage-5|5.116.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
 |kparts|6.31.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
 |kparts-5|5.116.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
+|kpat|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |kpeople|6.31.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
 |kpicosim-trinity|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
 |kpilot-trinity|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
+|kpimtextedit|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |kpipewire|6.7.6|6.8.4|desktop-kde|Compliance mode enabled, was '6.8.4'|
+|kpkpass|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |kplotting|6.31.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
 |kplotting-5|5.116.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
+|kpmcore|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |kpty|6.31.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
 |kpty-5|5.116.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
+|kpublictransport|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|kqtquickcharts|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |kquickcharts|6.31.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
 |kramdown|2.5.1|2.6.1|lang-ruby|Compliance mode enabled, was '2.6.1'|
 |krb5|1.22.2-final|1.22.3-final|app-network||
 |krb5+32|1.21.3-final|1.22.3-final|runtime-optenv32||
-|krdp|6.7.6|26.08.3|desktop-kde|Compliance mode enabled, was '26.08.3'|
+|krdc|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|krdp|6.7.6|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |krecipes-trinity|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
+|krecorder|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |krename-trinity|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
+|kreversi|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|krfb|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |krita|6.0.4|6.0.5|app-creativity||
+|kruler|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |krunner|6.31.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
 |krunner-5|5.116.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
 |krusader-trinity|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
+|ksanecore|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |kscope-trinity|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
 |kscreen|6.7.6|6.8.4|desktop-kde|Compliance mode enabled, was '6.8.4'|
 |kscreenlocker|6.7.6|6.8.4|desktop-kde|Compliance mode enabled, was '6.8.4'|
@@ -1076,26 +1244,44 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |kservice|6.31.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
 |kservice-5|5.116.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
 |ksh93|2020.0.0|1.0.10|app-shells|Compliance mode enabled, was '1.0.10'<br>Possible downgrade from the current version (2020.0.0 -> 1.0.10)|
+|kshisen|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |kshowmail-trinity|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
 |kshutdown-trinity|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
+|ksirk|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|ksmtp|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|ksnakeduel|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|kspaceduel|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|ksplash-engine-moodin-trinity|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
+|ksquares|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |ksquirrel-trinity|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
 |ksshaskpass|6.7.6|6.8.4|desktop-kde|Compliance mode enabled, was '6.8.4'|
 |kstars|3.7.8|3.8.6|desktop-kde|Compliance mode enabled, was '3.8.6'|
 |kstatusnotifieritem|6.31.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
 |kstreamripper-trinity|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
+|ksudoku|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |ksvg|6.31.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
+|ksystemlog|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |ksystemlog-trinity|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
 |ksystemstats|6.7.6|6.8.4|desktop-kde|Compliance mode enabled, was '6.8.4'|
+|kteatime|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |ktextaddons|2.2.0|2.3.0|desktop-kde|Compliance mode enabled, was '2.3.0'|
 |ktexteditor|6.31.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
 |ktexteditor-5|5.116.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
 |ktexttemplate|6.31.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
 |ktextwidgets|6.31.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
 |ktextwidgets-5|5.116.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
+|ktimer|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|ktnef|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|ktorrent|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |ktorrent-trinity|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
+|ktouch|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|ktrip|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|ktuberling|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|kturtle|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |kubernetes|1.37.1|1.37.4|app-containers|Compliance mode enabled, was '1.37.4'|
 |kubo|0.43.0|0.43.2|app-proxy|Compliance mode enabled, was '0.43.2'|
-|kunifiedpush|26.08.3|26.11.90|desktop-kde|Compliance mode enabled, was '26.11.90'|
+|kubrick|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|kunifiedpush|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |kunitconversion|6.31.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
 |kunitconversion-5|5.116.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
 |kvantum|1.1.2|1.1.9|desktop-kde|Compliance mode enabled, was '1.1.9'|
@@ -1104,15 +1290,20 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |kwallet|6.31.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
 |kwallet-5|5.116.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
 |kwallet-pam|6.7.6|6.8.4|desktop-kde|Compliance mode enabled, was '6.8.4'|
+|kwalletmanager|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|kwave|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |kwayland|6.7.6|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
 |kwayland-5|5.116.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
 |kwayland-integration|6.7.5|6.8.4|desktop-kde|Compliance mode enabled, was '6.8.4'|
-|kweathercore|26.08.3|26.11.90|desktop-kde|Compliance mode enabled, was '26.11.90'|
+|kweather|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|kweathercore|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |kwidgetsaddons|6.31.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
 |kwidgetsaddons-5|5.116.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
+|kwin|6.7.6|6.8.4|desktop-kde|Compliance mode enabled, was '6.8.4'|
 |kwin-x11|6.7.6|6.8.4|desktop-kde|Compliance mode enabled, was '6.8.4'|
 |kwindowsystem|6.31.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
 |kwindowsystem-5|5.116.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
+|kwordquiz|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |kwrited|6.7.6|6.8.4|desktop-kde|Compliance mode enabled, was '6.8.4'|
 |kxmleditor-trinity|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
 |kxmlgui|6.31.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
@@ -1133,7 +1324,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |lcms2|2.19|2.20|runtime-imaging|Compliance mode enabled, was '2.20'|
 |lcms2+32|2.19|2.20|runtime-optenv32|Compliance mode enabled, was '2.20'|
 |ldc|1.42.0|1.43.0|lang-dlang|Compliance mode enabled, was '1.43.0'|
-|lego|4.33.0|5.9.0|app-web|Compliance mode enabled, was '5.9.0'|
+|lego|4.33.0|5.10.0|app-web|Compliance mode enabled, was '5.10.0'|
 |leptonica|1.84.1|1.87.0|app-scientific|Compliance mode enabled, was '1.87.0'|
 |less|685|710|app-utils|Compliance mode enabled, was '710'|
 |lfortran|0.63.0|0.69.0|app-devel|Compliance mode enabled, was '0.69.0'|
@@ -1163,7 +1354,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |libcdio|2.3.0|2.4.0|runtime-devices|Compliance mode enabled, was '2.4.0'|
 |libcdio+32|2.3.0|2.4.0|runtime-optenv32|Compliance mode enabled, was '2.4.0'|
 |libcdio-paranoia|10.2<br>+2.0.2|2.0.2|runtime-devices|Compliance mode enabled, was '2.0.2'<br>Possible downgrade from the current version (10.2+2.0.2 -> 2.0.2)|
-|libcdr|0.1.8|0.1.9|runtime-imaging|Compliance mode enabled, was '0.1.9'|
+|libcdr|0.1.8|0.1.11|runtime-imaging|Compliance mode enabled, was '0.1.11'|
 |libcec|6.0.2|8.1.7|runtime-devices|Compliance mode enabled, was '8.1.7'|
 |libcgroup|2.0|3.2.0|app-admin|Compliance mode enabled, was '3.2.0'|
 |libchewing|0.10.3|0.13.1|runtime-i18n|Compliance mode enabled, was '0.13.1'|
@@ -1218,6 +1409,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |libgpg-error|1.58|1.62|runtime-cryptography|Compliance mode enabled, was '1.62'|
 |libgpg-error+32|1.51|1.62|runtime-optenv32|Compliance mode enabled, was '1.62'|
 |libgpiod|2.3.1|2.3.2|runtime-devices|Compliance mode enabled, was '2.3.2'|
+|libgravatar|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |libgsf|1.14.55|1.14.61|desktop-gnome|Compliance mode enabled, was '1.14.61'|
 |libgssglue|0.9|0.4|runtime-network|Compliance mode enabled, was '0.4'<br>Possible downgrade from the current version (0.9 -> 0.4)|
 |libgtop|2.41.3|2.41.5|desktop-gnome|Compliance mode enabled, was '2.41.5'|
@@ -1233,6 +1425,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |libime|1.1.17|1.1.18|runtime-i18n|Compliance mode enabled, was '1.1.18'|
 |libimobiledevice-glue|1.3.1|1.3.3|runtime-devices|Compliance mode enabled, was '1.3.3'|
 |libindi|2.1.7|2.2.6.1|runtime-scientific|Compliance mode enabled, was '2.2.6.1'|
+|libipset|1.1.1<br>+git20150311|1.1.1|runtime-network|Compliance mode enabled, was '1.1.1'|
 |libipt|2.1.1|2.2.1|runtime-devices|Compliance mode enabled, was '2.2.1'|
 |libiptcdata|1.0.4|1.0.5|runtime-network|Compliance mode enabled, was '1_0_5'|
 |libiscsi|1.18.0|1.20.3|runtime-network|Compliance mode enabled, was '1.20.3'|
@@ -1241,17 +1434,30 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |libjaylink|0.3.1|0.5.0|runtime-devices|Compliance mode enabled, was '0.5.0'|
 |libjcat|0.2.3|0.2.6|runtime-common|Compliance mode enabled, was '0.2.6'|
 |libjxl|0.12.0|0.13.0|runtime-imaging|Compliance mode enabled, was '0.13.0'|
-|libkdcraw-5|23.08.5|26.08.3|desktop-kde|Compliance mode enabled, was '26.08.3'|
+|libkcddb|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|libkdcraw|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|libkdcraw-5|23.08.5|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |libkdcraw-trinity|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
+|libkdegames|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|libkdepim|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|libkeduvocdocument|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|libkexiv2|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |libkexiv2-trinity|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
+|libkgapi|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |libkipi-trinity|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
 |libkkc|0.3.5<br>+git20240902|0.3.5|runtime-i18n|Compliance mode enabled, was '0.3.5'|
 |libkkc-data|0.2.7|0.3.5|runtime-i18n|Compliance mode enabled, was '0.3.5'|
+|libkleo|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|libkmahjongg|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|libkomparediff2|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |libkrunfw|5.6.2|6.0.0|runtime-virtualization|Compliance mode enabled, was '6.0.0'|
+|libksane|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |libksba|1.6.6|1.9.2|runtime-cryptography|Compliance mode enabled, was '1.9.2'|
 |libkscreen|6.7.6|6.8.4|desktop-kde|Compliance mode enabled, was '6.8.4'|
+|libksieve|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |libksquirrel-trinity|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
 |libksysguard|6.7.6|6.8.4|desktop-kde|Compliance mode enabled, was '6.8.4'|
+|libktorrent|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |libldac|2.0.2.3|2.0.2.6|runtime-multimedia|Compliance mode enabled, was '2.0.2.6'|
 |liblo|0.29|0.36|runtime-multimedia|Compliance mode enabled, was '0.36'|
 |liblouis|3.36.0|3.40.0|runtime-a11y|Compliance mode enabled, was '3.40.0'|
@@ -1319,6 +1525,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |libqalculate|5.6.0|5.13.2|runtime-scientific|Compliance mode enabled, was '5.13.2'|
 |libqmi|1.36.0|1.38.0|runtime-devices|Compliance mode enabled, was '1.38.0'|
 |libqofono|0.132|0.133|runtime-network|Compliance mode enabled, was '0.133'|
+|libqrtr-glib|1.2.2|1.4.0|runtime-network|Compliance mode enabled, was '1.4.0'|
 |libqtxdg|4.3.0|4.5.0|desktop-lxqt|Compliance mode enabled, was '4.5.0'|
 |libquotient|0.9.5|0.9.6.1|runtime-web|Compliance mode enabled, was '0.9.6.1'|
 |libqxp|0.0.2|0.0.3|runtime-productivity|Compliance mode enabled, was '0.0.3'|
@@ -1337,6 +1544,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |libsbsms|2.3.0|2.0.2|runtime-multimedia|Compliance mode enabled, was '2.0.2'<br>Possible downgrade from the current version (2.3.0 -> 2.0.2)|
 |libseccomp|2.6.0|2.6.2|runtime-common|Compliance mode enabled, was '2.6.2'|
 |libsecret|0.21.7|0.21.8.2|runtime-desktop|Compliance mode enabled, was '0.21.8.2'|
+|libserialport|0.1.1|0.1.2|runtime-devices|Compliance mode enabled, was '0.1.2'|
 |libshout|2.4.3|2.4.6|runtime-multimedia|Compliance mode enabled, was '2.4.6'|
 |libshout+32|2.4.3|2.4.6|runtime-optenv32|Compliance mode enabled, was '2.4.6'|
 |libsidplay|1.36.59|2.1.1|runtime-multimedia|Compliance mode enabled, was '2.1.1'|
@@ -1391,6 +1599,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |libuv|1.52.1|1.53.0|runtime-common|Compliance mode enabled, was '1.53.0'|
 |libva|2.23.0|2.24.1|runtime-multimedia|Compliance mode enabled, was '2.24.1'|
 |libva+32|2.23.0|2.24.1|runtime-optenv32|Compliance mode enabled, was '2.24.1'|
+|libva-nvidia-driver|0.0.18|0.0.19|runtime-multimedia|Compliance mode enabled, was '0.0.19'|
 |libva-utils|2.21.0|2.24.0|app-utils|Compliance mode enabled, was '2.24.0'|
 |libvarlink|23|24.0.1|runtime-common|Compliance mode enabled, was '24.0.1'|
 |libvips|8.18.4|8.19.0|runtime-imaging|Compliance mode enabled, was '8.19.0'|
@@ -1405,7 +1614,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |libwmf|0.2.13|0.2.17|runtime-imaging|Compliance mode enabled, was '0.2.17'|
 |libwnck|2.31.0|43.3|runtime-desktop|Compliance mode enabled, was '43.3'|
 |libwpe|1.16.2|1.16.3|runtime-web|Compliance mode enabled, was '1.16.3'|
-|libwpg|0.3.3|0.3.4|runtime-productivity|Compliance mode enabled, was '0.3.4'|
+|libwpg|0.3.3|0.3.5|runtime-productivity|Compliance mode enabled, was '0.3.5'|
 |libwps|0.4.14|0.4.15|runtime-productivity|Compliance mode enabled, was '0.4.15'|
 |libxcrypt+32|4.4.37|4.5.2|runtime-optenv32|Compliance mode enabled, was '4.5.2'|
 |libxcvt|0.1.2|0.1.3|runtime-display|Compliance mode enabled, was '0.1.3'|
@@ -1413,12 +1622,12 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |libxkbcommon|1.13.1|1.13.3|runtime-display|Compliance mode enabled, was '1.13.3'|
 |libxkbcommon+32|1.13.1|1.13.3|runtime-optenv32|Compliance mode enabled, was '1.13.3'|
 |libxml++|5.6.0|5.6.1|runtime-common|Compliance mode enabled, was '5.6.1'|
-|libxml++-2.6|2.42.3|5.6.1|runtime-common|Compliance mode enabled, was '5.6.1'|
 |libxml2-2|2.13.9|2.15.4|runtime-common|Compliance mode enabled, was '2.15.4'|
 |libxmlb|0.3.22|0.3.30|runtime-common|Compliance mode enabled, was '0.3.30'|
 |libxnvctrl|620.70.06|620.85.02|runtime-display|Compliance mode enabled, was '620.85.02'|
 |libxnvctrl+32|620.70.06|620.85.02|runtime-optenv32|Compliance mode enabled, was '620.85.02'|
 |libyang|3.13.6|6.4.13|runtime-network|Compliance mode enabled, was '6.4.13'|
+|libytnef|2.1.2|2.1.5|runtime-network|Compliance mode enabled, was '2.1.5'|
 |libzip|1.11.3|1.12.1|runtime-common|Compliance mode enabled, was '1.12.1'|
 |liferea|1.16.7|2.0.4|app-web|Compliance mode enabled, was '2.0.4'|
 |light-locker|1.8.0|1.9.0|app-utils|Compliance mode enabled, was '1.9.0'|
@@ -1464,6 +1673,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |log4cplus|2.1.2|2.2.0.1|runtime-common|Compliance mode enabled, was '2.2.0.1'|
 |log4cpp|1.1.3|1.1.6|runtime-common|Compliance mode enabled, was '1.1.6'|
 |logisim-evolution|5.0.0|5.1.0|app-scientific|Compliance mode enabled, was '5.1.0'|
+|lokalize|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |loudmouth|1.5.3|1.5.4|runtime-web|Compliance mode enabled, was '1.5.4'|
 |loupe|49.2|51.2|desktop-gnome|Compliance mode enabled, was '51.2'|
 |lowdown|1.1.2|3.2.1|app-doc|Compliance mode enabled, was '3_2_1'|
@@ -1471,6 +1681,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |lrs|071a|073a|app-scientific|Compliance mode enabled, was '073a'|
 |lrzsz|0.12.20|0.13.1.orig|app-network|Compliance mode enabled, was '0.13.1.orig'|
 |lsd|1.1.5|1.2.0|app-utils|Compliance mode enabled, was '1.2.0'|
+|lskat|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |lsof|4.99.5|4.99.7|app-utils|Compliance mode enabled, was '4.99.7'|
 |lsp-plugins|1.2.25|1.2.37|app-multimedia|Compliance mode enabled, was '1.2.37'|
 |lsscsi|0.32|0.33|app-utils|Compliance mode enabled, was '0.33'|
@@ -1483,6 +1694,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |luabind|0.9.1<br>+git20200524|0.9|lang-lua|Compliance mode enabled, was '0.9'<br>Possible downgrade from the current version (0.9.1+git20200524 -> 0.9)|
 |luabitop|1.0.2|1.0.4|lang-lua|Compliance mode enabled, was '1.0.4'|
 |luafilesystem|1.7.0.2|1.9.0|lang-lua|Compliance mode enabled, was '1_9_0'|
+|luajit|2.1.0b3<br>+git20250528|2.1.rolling|lang-lua|Compliance mode enabled, was '2.1.ROLLING'|
 |luarocks|3.11.1|3.13.0|lang-lua|Compliance mode enabled, was '3.13.0'|
 |lvm2|2.03.31|2.03.44|app-admin|Compliance mode enabled, was '2.03.44'|
 |lxgwcleargothic-font|1.001|1.003|desktop-fonts|Compliance mode enabled, was '1.003'|
@@ -1509,6 +1721,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |lxqt-themes|2.3.0|2.5.0|desktop-lxqt|Compliance mode enabled, was '2.5.0'|
 |lxqt-wallet|4.0.2|4.1.0|desktop-lxqt|Compliance mode enabled, was '4.1.0'|
 |lychee|0.23.0|0.24.2|app-web|Compliance mode enabled, was '0.24.2'|
+|lyrica|0.24|legacy|app-multimedia|Compliance mode enabled, was 'legacy'<br>Versions not comparable: `0.24` and `legacy`|
 |lyx|2.5.0|2.5.3|app-doc|Compliance mode enabled, was '2.5.3'|
 |lz4|1.11.0|1.11.1|app-utils|Compliance mode enabled, was '1.11.1'|
 |lzd|1.4|1.5|app-utils|Compliance mode enabled, was '1.5'|
@@ -1517,6 +1730,8 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |m1n1|2.0.0|2.0.1|runtime-kernel||
 |m4rie|20200125|20250103|runtime-scientific|Compliance mode enabled, was '20250103'|
 |mac-fdisk|0.1|0.1.orig|app-admin|Compliance mode enabled, was '0.1.orig'<br>Possible downgrade from the current version (0.1 -> 0.1.orig)|
+|mailcommon|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|mailimporter|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |maim|5.5.3|5.8.2|app-utils|Compliance mode enabled, was '5.8.2'|
 |makedumpfile|1.7.8|1.8.0|app-devel|Compliance mode enabled, was '1.8.0'|
 |makemkv|1.18.4|2.1.0|app-multimedia|Compliance mode enabled, was '2.1.0'|
@@ -1524,12 +1739,14 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |malcontent|0.13.1|0.14.0|runtime-desktop|Compliance mode enabled, was '0.14.0'|
 |man-db|2.13.1|2.13.3|app-utils|Compliance mode enabled, was '2.13.3'|
 |manifold|3.5.2|4.0.0|runtime-display|Compliance mode enabled, was '4.0.0'|
+|marble|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |mari0|1.6.2|1.6.3|app-games|Compliance mode enabled, was '1.6.3'|
 |mariadb|13.0.1|13.2.1|app-database|Compliance mode enabled, was '13.2.1'|
 |marisa|0.2.7|0.3.1|runtime-common|Compliance mode enabled, was '0.3.1'|
 |mark-shot|0.1.51|0.2.8|app-utils|Compliance mode enabled, was '0.2.8'|
 |markdown|3.10.3|3.11.4|lang-python|Compliance mode enabled, was '3.11.4'|
 |markdown-it|4.2.0|4.3.0|lang-python|Compliance mode enabled, was '4.3.0'|
+|markdownpart|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |markupsafe|3.0.3|3.0.4|lang-python|Compliance mode enabled, was '3.0.4'|
 |marshmallow|4.3.1|4.4.0|lang-python|Compliance mode enabled, was '4.4.0'|
 |mate-control-center|1.28.1|1.29.1|desktop-mate|Compliance mode enabled, was '1.29.1'|
@@ -1554,6 +1771,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |maxima|5.48.1|5.50.0|app-scientific|Compliance mode enabled, was '5.50.0'|
 |mbedtls|3.6.6|4.3.0|runtime-cryptography|Compliance mode enabled, was '4.3.0'|
 |mbedtls+32|3.6.6|4.3.0|runtime-optenv32|Compliance mode enabled, was '4.3.0'|
+|mbox-importer|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |mbpfan|2.4.0|2.5.0|app-admin|Compliance mode enabled, was '2.5.0'|
 |mcfly|0.9.3|0.9.4|app-utils|Compliance mode enabled, was '0.9.4'|
 |md4c|0.5.2|0.6.0|runtime-doc|Compliance mode enabled, was '0.6.0'|
@@ -1569,21 +1787,25 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |mengshen-pinyin-font|20260721-150022|20261203-154900|desktop-fonts||
 |menu-cache|1.1.0|1.1.1|desktop-lxde|Compliance mode enabled, was '1.1.1'|
 |merge3|0.0.16|1.0.0|lang-python|Compliance mode enabled, was '1.0.0'|
+|merkuro|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |mesa|26.2.6|26.3.2|runtime-display||
 |mesa+32|26.2.6|26.3.2|runtime-optenv32||
 |mesa-amber|21.3.9|26.3.2|runtime-display|Compliance mode enabled, was '26.3.2'|
 |mesen|0.9.9|2.1.1|app-games|Compliance mode enabled, was '2.1.1'|
 |meson-python|0.20.0|0.22.1|lang-python|Compliance mode enabled, was '0.22.1'|
+|messagelib|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |metasploit-framework|6.5.3|6.5.14|app-penetration|Compliance mode enabled, was '6.5.14'|
 |microsoft-gsl|3.0.1|5.0.1|runtime-common|Compliance mode enabled, was '5.0.1'|
 |miller|6.21.0|6.24.0|app-utils|Compliance mode enabled, was '6.24.0'|
 |milou|6.7.6|6.8.4|desktop-kde|Compliance mode enabled, was '6.8.4'|
 |mimalloc|3.5.4|3.7.2|runtime-common|Compliance mode enabled, was '3.7.2'|
+|mimetreeparser|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |mini-portile|2.8.8|2.8.9|lang-ruby|Compliance mode enabled, was '2.8.9'|
 |minikube|1.35.0|1.39.0|app-containers|Compliance mode enabled, was '1.39.0'|
 |miniserve|0.29.0|0.35.0|app-web|Compliance mode enabled, was '0.35.0'|
 |miniupnpc|2.3.3|2.3.5|app-network|Compliance mode enabled, was '2.3.5'|
 |miniupnpd|2.3.11|2.3.12|app-network|Compliance mode enabled, was '2.3.12'|
+|minuet|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |mitmproxy|12.2.3|12.3.1|app-network|Compliance mode enabled, was '12.3.1'|
 |mitmproxy-rs|0.12.9|0.12.16|app-network|Compliance mode enabled, was '0.12.16'|
 |mixxx|2.5.2|2.5.6|app-creativity|Compliance mode enabled, was '2.5.6'|
@@ -1603,7 +1825,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |mp4v2|4.1.6|2.1.3|app-multimedia|Compliance mode enabled, was '2.1.3'<br>Possible downgrade from the current version (4.1.6 -> 2.1.3)|
 |mp4v2+32|4.1.3|2.1.3|runtime-optenv32|Compliance mode enabled, was '2.1.3'<br>Possible downgrade from the current version (4.1.3 -> 2.1.3)|
 |mpc+32|1.3.1|1.4.1|runtime-optenv32|Compliance mode enabled, was '1.4.1'|
-|mpd|0.25|0.25.1|app-multimedia|Compliance mode enabled, was '0.25.1'|
+|mpd|0.25|0.25.2|app-multimedia|Compliance mode enabled, was '0.25.2'|
 |mpdecimal|4.0.0|4.0.1|runtime-common|Compliance mode enabled, was '4.0.1'|
 |mpfi|1.5.4|1.5.5|runtime-scientific|Compliance mode enabled, was '1.5.5'|
 |mpfr+32|4.2.1|4.2.2|runtime-optenv32|Compliance mode enabled, was '4.2.2'|
@@ -1654,6 +1876,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |ndctl|83|85|app-admin|Compliance mode enabled, was '85'|
 |ndisc6|1.0.8|1.0.9|app-network|Compliance mode enabled, was '1.0.9'|
 |nemo|6.6.4|6.8.6|desktop-cinnamon|Compliance mode enabled, was '6.8.6'|
+|neochat|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |neofetch|8.0.2|7.1.0|app-utils|Compliance mode enabled, was '7.1.0'<br>Possible downgrade from the current version (8.0.2 -> 7.1.0)|
 |neomutt|20260504|20260616|app-web|Compliance mode enabled, was '20260616'|
 |neon|0.33.0|0.37.1|runtime-web|Compliance mode enabled, was '0.37.1'|
@@ -1689,11 +1912,11 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |nlopt|2.10.0|2.11.0|runtime-scientific|Compliance mode enabled, was '2.11.0'|
 |nmap|7.991|7.993|app-network|Compliance mode enabled, was '7.993'|
 |nng|1.10.1|2.1.0|runtime-network|Compliance mode enabled, was '2.1.0'|
-|noctalia-shell|5.6.0|5.7.0|runtime-desktop|Compliance mode enabled, was '5.7.0'|
 |nodejs-22|22.23.5|22.24.0|lang-js|Compliance mode enabled, was '22.24.0'|
 |nodejs-24|24.23.0|24.24.0|lang-js|Compliance mode enabled, was '24.24.0'|
 |nodejs-26|26.14.0|26.15.0|lang-js|Compliance mode enabled, was '26.15.0'|
 |noip|2.1.9|3.3.0|app-network|Compliance mode enabled, was '3.3.0'|
+|noise-suppression-for-voice|1.10|1.22|app-multimedia|Compliance mode enabled, was '1.22'|
 |nokogiri|1.18.10|1.19.7|lang-ruby|Compliance mode enabled, was '1.19.7'|
 |nomino|1.3.1|1.6.4|app-utils|Compliance mode enabled, was '1.6.4'|
 |normaliz|3.11.0|3.11.1|app-scientific|Compliance mode enabled, was '3.11.1'|
@@ -1702,8 +1925,6 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |nsd|4.15.3|4.15.4|app-network|Compliance mode enabled, was '4.15.4'|
 |nspr|4.40|4.41|runtime-common|Compliance mode enabled, was '4.41'|
 |nspr+32|4.40|4.41|runtime-optenv32|Compliance mode enabled, was '4.41'|
-|nss|3.134|3.135|runtime-cryptography|Compliance mode enabled, was '3.135'|
-|nss+32|3.134|3.135|runtime-optenv32|Compliance mode enabled, was '3.135'|
 |nss-mdns|0.14.1|0.15.1|runtime-network|Compliance mode enabled, was '0.15.1'|
 |ntfs-3g|2026.9.28|2026.11.30|app-admin|Compliance mode enabled, was '2026.11.30'|
 |ntl|11.5.1|11.6.0|runtime-scientific|Compliance mode enabled, was '11.6.0'|
@@ -1728,6 +1949,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |ogre|14.4.1|14.6.4|runtime-imaging|Compliance mode enabled, was '14.6.4'|
 |oh-my-rime|4.0.1|4.0.3|app-utils|Compliance mode enabled, was '4.0.3'|
 |okteta|0.26.25|0.26.28|desktop-kde|Compliance mode enabled, was '0.26.28'|
+|okular|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |onboard|1.4.3-7|1.4.4-6|app-a11y||
 |onedrive|2.5.11|2.5.12|app-web|Compliance mode enabled, was '2.5.12'|
 |onedrivegui|1.3.0|2.4.0|app-web|Compliance mode enabled, was '2.4.0'|
@@ -1758,6 +1980,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |openjdk-11|11.0.33-ga|11.0.34+1|lang-java||
 |openjdk-17|17.0.21.1-ga|17.0.22+5|lang-java||
 |openjdk-21|21.0.13.1-ga|21.0.14+5|lang-java||
+|openjdk-25|25.0.5.1-ga|25.0.6+6|lang-java||
 |openjdk-8|8u512-ga|8u522-b03|groups||
 |openjfx-17|17.0.20<br>+3|17.0.21+1|lang-java|Compliance mode enabled, was '17.0.21+1'|
 |openjfx-21|21.0.12<br>+3|21.0.13+1|lang-java|Compliance mode enabled, was '21.0.13+1'|
@@ -1765,6 +1988,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |openldap|2.6.13|2.7.2|app-admin||
 |openldap+32|2.6.13|2.7.2|runtime-optenv32||
 |openmpi|4.1.6|5.0.11|app-scientific|Compliance mode enabled, was '5.0.11'|
+|openmpt|0.7.13|0.8.10|app-multimedia|Compliance mode enabled, was '0.8.10'|
 |openpgl|0.5.0|0.7.1|runtime-creativity|Compliance mode enabled, was '0.7.1'|
 |openrazer|3.11.0|3.12.5|app-devices|Compliance mode enabled, was '3.12.5'|
 |openscad|2021.01<br>+git20251218|2021.01|app-creativity|Compliance mode enabled, was '2021.01'|
@@ -1805,6 +2029,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |packaging|26.3|26.4|lang-python|Compliance mode enabled, was '26.4'|
 |pahole|1.25|1.32|app-utils|Compliance mode enabled, was '1.32'|
 |pakfixer|0.1.7|libabbs-0.1.0|app-utils|Compliance mode enabled, was 'libabbs-0.1.0'<br>Possible downgrade from the current version (0.1.7 -> libabbs-0.1.0)|
+|palapeli|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |pam-wrapper|1.1.3|1.1.8|app-devel|Compliance mode enabled, was '1.1.8'|
 |pandas|3.0.5|3.1.2|lang-python|Compliance mode enabled, was '3.1.2'|
 |pandoc|3.13|3.14|app-doc|Compliance mode enabled, was '3.14'|
@@ -1813,15 +2038,18 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |pangomm|2.46.3|2.58.0|runtime-desktop|Compliance mode enabled, was '2.58.0'|
 |pangomm-2.48|2.56.1|2.58.0|runtime-desktop|Compliance mode enabled, was '2.58.0'|
 |paper-icon-theme|20180816|1.5.0|desktop-themes|Compliance mode enabled, was '1.5.0'<br>Possible downgrade from the current version (20180816 -> 1.5.0)|
+|papers|49.4|51.1|desktop-gnome|Compliance mode enabled, was '51.1'|
 |paq8o|9|10t|app-utils|Compliance mode enabled, was '10t'|
 |par2cmdline|1.0.0|2.0.0|app-utils|Compliance mode enabled, was '2.0.0'|
 |parallel|20250422|20261122|app-utils|Compliance mode enabled, was '20261122'|
 |paramiko|5.0.0|5.1.0|lang-python|Compliance mode enabled, was '5.1.0'|
 |pari|2.17.4|2.19.1|app-scientific|Compliance mode enabled, was '2.19.1'|
+|parley|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |parso|0.8.7|0.8.8|lang-python|Compliance mode enabled, was '0.8.8'|
 |partclone|0.3.47|0.3.56|app-admin|Compliance mode enabled, was '0.3.56'|
 |parted|3.6|3.8|app-admin|Compliance mode enabled, was '3.8'|
 |partimage|0.6.9|0.7.2|app-admin|Compliance mode enabled, was '0.7.2'|
+|partitionmanager|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |paseo|0.20.2|0.20.3|app-vibe|Compliance mode enabled, was '0.20.3'|
 |passt|2026_09_25.df90211|2026_12_04.a39d958|app-network||
 |patatt|0.7.0|0.8.0|app-devel|Compliance mode enabled, was '0.8.0'|
@@ -1829,6 +2057,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |patiencediff|0.2.19|1.0.2|lang-python|Compliance mode enabled, was '1.0.2'|
 |pavucontrol-qt|2.3.0|2.5.1|desktop-lxqt|Compliance mode enabled, was '2.5.1'|
 |pbr|7.0.3|7.1.3|lang-python|Compliance mode enabled, was '7.1.3'|
+|pbs-installer|2026.8.14|2026.12.10|lang-python|Compliance mode enabled, was '2026.12.10'|
 |pcaudiolib|1.2|1.3|runtime-multimedia|Compliance mode enabled, was '1.3'|
 |pciutils|3.14.0|3.15.0|app-utils|Compliance mode enabled, was '3.15.0'|
 |pcmanfm-qt|2.3.0|2.5.0|desktop-lxqt|Compliance mode enabled, was '2.5.0'|
@@ -1869,7 +2098,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |perl-http-cookies|6.11|6.12|lang-perl|Compliance mode enabled, was '6.12'|
 |perl-http-date|6.07|6.08|lang-perl|Compliance mode enabled, was '6.08'|
 |perl-http-message|7.02|7.04|lang-perl|Compliance mode enabled, was '7.04'|
-|perl-image-exiftool|13.59|13.66|lang-perl|Compliance mode enabled, was '13.66'|
+|perl-image-exiftool|13.59|13.68|lang-perl|Compliance mode enabled, was '13.68'|
 |perl-javascript-minifier-xs|0.15|0.16|lang-perl|Compliance mode enabled, was '0.16'|
 |perl-json|4.11|4.12|lang-perl|Compliance mode enabled, was '4.12'|
 |perl-json-xs|4.04|4.06|lang-perl|Compliance mode enabled, was '4.06'|
@@ -1877,7 +2106,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |perl-lwp-protocol-https|6.15|6.17|lang-perl|Compliance mode enabled, was '6.17'|
 |perl-mail-dkim|1.20240923|1.20261116|lang-perl|Compliance mode enabled, was '1.20261116'|
 |perl-mail-spf|3.20260331|3.20261105|lang-perl|Compliance mode enabled, was '3.20261105'|
-|perl-mime-tools|5.517|5.523|lang-perl|Compliance mode enabled, was '5.523'|
+|perl-mime-tools|5.517|5.524|lang-perl|Compliance mode enabled, was '5.524'|
 |perl-module-pluggable|6.3|6.4|lang-perl|Compliance mode enabled, was '6.4'|
 |perl-mozilla-ca|20250602|20261204|lang-perl|Compliance mode enabled, was '20261204'|
 |perl-net-dns|1.55|1.58|lang-perl|Compliance mode enabled, was '1.58'|
@@ -1903,11 +2132,16 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |php-ds|1.6.0|2.0.0|lang-php|Compliance mode enabled, was '2.0.0'|
 |physfs|3.0.2|3.2.0|runtime-common|Compliance mode enabled, was '3.2.0'|
 |picard|2.13.3|3.0.6|app-multimedia|Compliance mode enabled, was '3.0.6'|
+|picmi|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |picotool|2.3.0|2.3.1|app-devel||
 |pikepdf|10.5.1|10.18.4|app-doc|Compliance mode enabled, was '10.18.4'|
 |piklab-trinity|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
 |pilot-link|0.12.5|0.15.0|app-utils|Compliance mode enabled, was '0.15.0'|
-|pipx|1.16.7|1.19.4|lang-python|Compliance mode enabled, was '1.19.4'|
+|pim-data-exporter|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|pim-sieve-editor|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|pimcommon|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|pip|26.2.1|26.3.1|lang-python|Compliance mode enabled, was '26.3.1'|
+|pipx|1.16.7|1.20.0|lang-python|Compliance mode enabled, was '1.20.0'|
 |pixi|0.84.1|0.86.0|app-devel|Compliance mode enabled, was '0.86.0'|
 |pkcs11-helper|1.30.0|1.31.0|runtime-cryptography|Compliance mode enabled, was '1.31.0'|
 |pkgconf|3.0.9|3.0.11|app-devel|Compliance mode enabled, was '3.0.11'|
@@ -1927,7 +2161,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |plasma-pa|6.7.6|6.8.4|desktop-kde|Compliance mode enabled, was '6.8.4'|
 |plasma-pk-updates|0.3.2|6.8.4|desktop-kde|Compliance mode enabled, was '6.8.4'|
 |plasma-sdk|6.7.6|6.8.4|desktop-kde|Compliance mode enabled, was '6.8.4'|
-|plasma-settings|26.08.3|26.11.90|desktop-kde|Compliance mode enabled, was '26.11.90'|
+|plasma-settings|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |plasma-systemmonitor|6.7.6|6.8.4|desktop-kde|Compliance mode enabled, was '6.8.4'|
 |plasma-thunderbolt|6.7.6|6.8.4|desktop-kde|Compliance mode enabled, was '6.8.4'|
 |plasma-vault|6.7.6|6.8.4|desktop-kde|Compliance mode enabled, was '6.8.4'|
@@ -1936,6 +2170,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |plasma-workspace|6.7.6|6.8.4|desktop-kde|Compliance mode enabled, was '6.8.4'|
 |plasma-workspace-wallpapers|6.7.6|6.8.4|desktop-kde|Compliance mode enabled, was '6.8.4'|
 |plasma5support|6.7.6|6.8.4|desktop-kde|Compliance mode enabled, was '6.8.4'|
+|plasmatube|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |platformdirs|4.11.3|4.14.10|lang-python|Compliance mode enabled, was '4.14.10'|
 |plocate|1.1.22|1.1.25|app-utils|Compliance mode enabled, was '1.1.25'|
 |pluggy|1.6.0|1.7.0|lang-python|Compliance mode enabled, was '1.7.0'|
@@ -1974,6 +2209,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |powerpc-utils|1.3.13|1.3.15|app-admin|Compliance mode enabled, was '1.3.15'|
 |powershell|7.6.5|7.7.1|app-shells|Compliance mode enabled, was '7.7.1'|
 |powertop|2.15|2.16.1|app-utils|Compliance mode enabled, was '2.16.1'|
+|poxml|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |ppl|1.2|2.0|runtime-scientific|Compliance mode enabled, was '2.0'|
 |ppp|2.5.2|2.5.5|app-network|Compliance mode enabled, was '2.5.5'|
 |ppsspp|1.20.1|2.0|app-games|Compliance mode enabled, was '2.0'|
@@ -1981,10 +2217,11 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |premake|5.0.0~beta1|5.0.0|app-utils|Compliance mode enabled, was '5.0.0'|
 |presenterm|0.15.1|0.16.1|app-productivity|Compliance mode enabled, was '0.16.1'|
 |prettytable|3.18.0|3.19.0|lang-python|Compliance mode enabled, was '3.19.0'|
-|print-manager|6.7.6|26.08.3|desktop-kde|Compliance mode enabled, was '26.08.3'|
+|print-manager|6.7.6|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |prismlauncher|11.1.1|12.0.0|app-games|Compliance mode enabled, was '12.0.0'|
 |prison|6.31.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
 |privoxy|4.2.0|4.1.0|app-network|Compliance mode enabled, was '4.1.0'<br>Possible downgrade from the current version (4.2.0 -> 4.1.0)|
+|procps|4.0.7|4.0.8|app-utils|Compliance mode enabled, was '4.0.8'|
 |projectm|4.0.0|4.1.8|runtime-multimedia|Compliance mode enabled, was '4.1.8'|
 |prometheus-blackbox-exporter|0.28.0|0.30.0|app-admin|Compliance mode enabled, was '0.30.0'|
 |prometheus-node-exporter|1.11.1|1.13.1|app-admin|Compliance mode enabled, was '1.13.1'|
@@ -2012,7 +2249,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |purpose-5|5.116.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
 |putty|0.84|0.85|app-network|Compliance mode enabled, was '0.85'|
 |pv|1.12.0|1.12.7|app-utils|Compliance mode enabled, was '1.12.7'|
-|py-filelock|3.32.4|4.4.2|lang-python|Compliance mode enabled, was '4.4.2'|
+|py-filelock|3.32.4|4.5.0|lang-python|Compliance mode enabled, was '4.5.0'|
 |py-setproctitle|1.3.7|1.3.8|lang-python|Compliance mode enabled, was '1.3.8'|
 |pycairo|1.29.1|1.29.2|lang-python|Compliance mode enabled, was '1.29.2'|
 |pycares|5.0.1|5.2.1|lang-python|Compliance mode enabled, was '5.2.1'|
@@ -2057,6 +2294,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |python-installer|1.0.1|1.1.0|lang-python|Compliance mode enabled, was '1.1.0'|
 |python-kaitaistruct|0.11|2.0.0~a1|lang-python|Compliance mode enabled, was '2.0.0a1'|
 |python-lz4|4.4.5|4.4.4|lang-python|Compliance mode enabled, was '4.4.4'<br>Possible downgrade from the current version (4.4.5 -> 4.4.4)|
+|python-markdown-math|0.9|0.10|lang-python|Compliance mode enabled, was '0.10'|
 |python-mpd2|3.1.1|3.1.2|lang-python|Compliance mode enabled, was '3.1.2'|
 |python-msgpack|1.2.2|1.2.4|lang-python|Compliance mode enabled, was '1.2.4'|
 |python-pam|2.0.2|2.1.1|lang-python|Compliance mode enabled, was '2.1.1'|
@@ -2079,11 +2317,13 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |qjackctl|1.0.1|1.0.6|app-multimedia|Compliance mode enabled, was '1.0.6'|
 |qmic|1.0|0.1|app-devel|Compliance mode enabled, was '0.1'<br>Possible downgrade from the current version (1.0 -> 0.1)|
 |qmidiarp|0.7.2|0.7.5|app-multimedia|Compliance mode enabled, was '0.7.5'|
+|qmlkonsole|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |qmltermwidget|0.2.0<br>+git20220109|0.6.0|runtime-desktop|Compliance mode enabled, was '0.6.0'|
 |qmmp|2.3.3|2.4.3|app-multimedia|Compliance mode enabled, was '2.4.3'|
 |qpageview|1.0.5|1.0.6|lang-python|Compliance mode enabled, was '1.0.6'|
 |qpdf|12.3.2|12.4.3|app-doc|Compliance mode enabled, was '12.4.3'|
 |qps|2.12.0|2.14.0|desktop-lxqt|Compliance mode enabled, was '2.14.0'|
+|qpwgraph|1.0.5|1.1.0|app-multimedia|Compliance mode enabled, was '1.1.0'|
 |qqc2-breeze-style|6.7.6|6.8.4|desktop-kde|Compliance mode enabled, was '6.8.4'|
 |qqc2-desktop-style|6.31.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
 |qrencode|4.0.2|4.1.1|runtime-imaging|Compliance mode enabled, was '4.1.1'|
@@ -2129,7 +2369,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |recode+32|3.7.14|3.7.17|runtime-optenv32|Compliance mode enabled, was '3.7.17'|
 |redis|8.10.2|8.12.2|app-database|Compliance mode enabled, was '8.12.2'|
 |redsocks2|0.71|test4|app-proxy|Compliance mode enabled, was 'test4'<br>Versions not comparable: `0.71` and `test4`|
-|regex|2026.9.3|2026.12.8|lang-python|Compliance mode enabled, was '2026.12.8'|
+|regex|2026.9.3|2026.12.10|lang-python|Compliance mode enabled, was '2026.12.10'|
 |remmina|1.4.43|1.4.44|app-network|Compliance mode enabled, was '1.4.44'|
 |rencode|1.0.8|1.0.9|lang-python|Compliance mode enabled, was '1.0.9'|
 |renderdoc|1.46|1.47|app-devel|Compliance mode enabled, was '1.47'|
@@ -2151,6 +2391,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |rocm-amdsmi|10.2|10.4.63410|runtime-rocm|Compliance mode enabled, was '10.4.63410'|
 |rocm-aqlprofile|10.2|10.4.63410|runtime-rocm|Compliance mode enabled, was '10.4.63410'|
 |rocm-bandwidth-test|6.4.3|20250912.42|runtime-rocm|Compliance mode enabled, was '20250912-42'|
+|rocm-clr|10.2|10.4.63410|runtime-rocm|Compliance mode enabled, was '10.4.63410'|
 |rocm-cmake|10.2|20250912.42|runtime-rocm|Compliance mode enabled, was '20250912-42'|
 |rocm-comgr|10.2|20250912.42|runtime-rocm|Compliance mode enabled, was '20250912-42'|
 |rocm-composable-kernel|10.2|7.14.0|runtime-rocm|Compliance mode enabled, was '7.14.0'<br>Possible downgrade from the current version (10.2 -> 7.14.0)|
@@ -2197,6 +2438,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |rocm-transfer-bench|1.71.02|20250912.42|runtime-rocm|Compliance mode enabled, was '20250912-42'|
 |rocminfo|10.2|10.4.63410|runtime-rocm|Compliance mode enabled, was '10.4.63410'|
 |rocr-runtime|10.2|10.4.63410|runtime-rocm|Compliance mode enabled, was '10.4.63410'|
+|rocs|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |rootlesskit|3.1.0|3.4.0|app-admin|Compliance mode enabled, was '3.4.0'|
 |ropy|0.2.0~beta|0.7.4|app-utils|Compliance mode enabled, was '0.7.4'|
 |rosdistro|1.0.1|1.1.0|app-devel|Compliance mode enabled, was '1.1.0'|
@@ -2238,7 +2480,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |s3fs|2026.7.0|2026.9.0|lang-python|Compliance mode enabled, was '2026.9.0'|
 |s3transfer|0.19.2|0.19.3|lang-python|Compliance mode enabled, was '0.19.3'|
 |sagemath|10.7|10.10|app-scientific|Compliance mode enabled, was '10.10'|
-|samba|4.24.5|4.25.2|app-network|Compliance mode enabled, was '4.25.2'|
+|samba|4.24.5|4.25.3|app-network|Compliance mode enabled, was '4.25.3'|
 |sanlock|3.8.5|5.1.1|app-admin|Compliance mode enabled, was '5.1.1'|
 |sassc|3.6.1|3.6.2|app-devel|Compliance mode enabled, was '3.6.2'|
 |sbc|2.0|2.2|app-multimedia|Compliance mode enabled, was '2.2'|
@@ -2287,20 +2529,22 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |shadow|4.19.4|4.20.4|app-admin|Compliance mode enabled, was '4.20.4'|
 |shapelib|1.5.0|1.6.3|runtime-imaging|Compliance mode enabled, was '1.6.3'|
 |shotcut|26.6.25|26.11.15|app-creativity|Compliance mode enabled, was '26.11.15'|
-|shtab|1.12.1|1.14.1|lang-python|Compliance mode enabled, was '1.14.1'|
+|shtab|1.12.1|1.14.2|lang-python|Compliance mode enabled, was '1.14.2'|
 |siege|4.0.7|4.2.2|app-network|Compliance mode enabled, was '4.2.2'|
+|signon-kwallet-extension|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |signon-ui|0.17<br>+git20231016|0.15|runtime-desktop|Compliance mode enabled, was '0.15'<br>Possible downgrade from the current version (0.17+git20231016 -> 0.15)|
 |simde|0.8.4-rc3|0.8.2|runtime-common|Possible downgrade from the current version (0.8.4-rc3 -> 0.8.2)|
 |simdutf|9.2.1|9.5.1|runtime-common|Compliance mode enabled, was '9.5.1'|
 |simple-scan|49.1|50.0|desktop-gnome|Compliance mode enabled, was '50.0'|
 |simplejson|4.2.0|4.3.0|lang-python|Compliance mode enabled, was '4.3.0'|
 |simplescreenrecorder|0.4.4<br>+git20260814|0.4.4|app-multimedia|Compliance mode enabled, was '0.4.4'|
-|sing-box|1.14.7|1.14.8|app-proxy|Compliance mode enabled, was '1.14.8'|
+|sing-box|1.14.7|1.14.9|app-proxy|Compliance mode enabled, was '1.14.9'|
 |singular|4-4-1|4-4-1p5|app-scientific|Possible downgrade from the current version (4-4-1 -> 4-4-1p5)|
 |sip|6.17.2|6.17.3|lang-python|Compliance mode enabled, was '6.17.3'|
 |sip-4|4.19.25|6.17.3|lang-python|Compliance mode enabled, was '6.17.3'|
 |siyuan|3.8.10|3.9.0|app-editors|Compliance mode enabled, was '3.9.0'|
-|skanlite|26.08.3|26.11.90|desktop-kde|Compliance mode enabled, was '26.11.90'|
+|skanlite|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|skanpage|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |skate|1.0.1|1.1.0|app-utils|Compliance mode enabled, was '1.1.0'|
 |skopeo|1.22.0|1.25.2|app-containers|Compliance mode enabled, was '1.25.2'|
 |sleepy-launcher|1.9.3|1.9.4|app-games|Compliance mode enabled, was '1.9.4'|
@@ -2313,10 +2557,12 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |smb4k-trinity|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
 |smpeg|0.4.5|2.0.0|app-multimedia|Compliance mode enabled, was '2_0_0'|
 |smpeg+32|0.4.5|2.0.0|runtime-optenv32|Compliance mode enabled, was '2_0_0'|
+|smplayer|25.6.0|26.8.29|app-multimedia|Compliance mode enabled, was '26.8.29'|
 |snapd|2.74.1|2.78|app-admin|Compliance mode enabled, was '2.78'|
 |snapd-glib|1.70|1.72|runtime-admin|Compliance mode enabled, was '1.72'|
 |snappy|1.2.2|1.3.1|runtime-common|Compliance mode enabled, was '1.3.1'|
 |snapshot|49.1|51.0|desktop-gnome|Compliance mode enabled, was '51.0'|
+|sndio|1.10.0|1.11.0|app-multimedia|Compliance mode enabled, was '1.11.0'|
 |snes9x|1.63<br>+git20260413|1.63|app-games|Compliance mode enabled, was '1.63'|
 |snowball|2.1.0|3.2.1|runtime-common|Compliance mode enabled, was '3.2.1'|
 |snowballstemmer|3.1.1|3.2.1|lang-python|Compliance mode enabled, was '3.2.1'|
@@ -2335,6 +2581,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |sord|0.16.10|0.16.22|runtime-common|Compliance mode enabled, was '0.16.22'|
 |sos|4.4|4.12.1|lang-python|Compliance mode enabled, was '4.12.1'|
 |soundkonverter-trinity|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
+|soundtouch|2.3.3|2.4.1|app-multimedia|Compliance mode enabled, was '2.4.1'|
 |soundtouch+32|2.3.3|2.4.1|runtime-optenv32|Compliance mode enabled, was '2.4.1'|
 |soupsieve|2.10|4.1.4|lang-python|Compliance mode enabled, was '4.1.4'|
 |spandsp|0.0.6|3.1.2|runtime-multimedia|Compliance mode enabled, was '3.1.2'|
@@ -2343,7 +2590,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |spdlog|1.16.0|1.17.0|runtime-common|Compliance mode enabled, was '1.17.0'|
 |spdx-licenses|3.25.0|3.29.0|runtime-data|Compliance mode enabled, was '3.29.0'|
 |speakersafetyd|1.1.2|3.0.0|app-multimedia|Compliance mode enabled, was '3.0.0'|
-|spectacle|6.7.6|26.08.3|desktop-kde|Compliance mode enabled, was '26.08.3'|
+|spectacle|6.7.6|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |spglib|1.16.2|2.8.0|runtime-scientific|Compliance mode enabled, was '2.8.0'|
 |sphinx|9.1.0|9.2.0|app-doc|Compliance mode enabled, was '9.2.0'|
 |sphinxcontrib-jsmath|1.0.1|2.0.0|app-doc|Compliance mode enabled, was '2.0.0'|
@@ -2376,6 +2623,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |steam|1.0.0.85|1.0.0.87|app-games|Compliance mode enabled, was '1.0.0.87'|
 |stellarium|25.3|26.3|app-scientific|Compliance mode enabled, was '26.3'|
 |stellarsolver|2.6|2.9|app-scientific|Compliance mode enabled, was '2.9'|
+|step|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |stevedore|5.9.1|5.10.0|lang-python|Compliance mode enabled, was '5.10.0'|
 |stlink|1.7.0|1.9.0|app-devel|Compliance mode enabled, was '1.9.0'|
 |strace|7.1|7.3|app-devel|Compliance mode enabled, was '7.3'|
@@ -2393,7 +2641,9 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |sunxi-tools|1.4.2<br>+git20220729|1.4.2|app-devel|Compliance mode enabled, was '1.4.2'|
 |superslicer|2.7.61.10|2.7.63.3-citest|app-creativity|Compliance mode enabled, was '2.7.63.3-citest'|
 |supertux|0.7.0|0.7.0.2|app-games|Compliance mode enabled, was '0.7.0.2'|
+|svgpart|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |svt-av1|3.1.0|4.3.1|runtime-multimedia|Compliance mode enabled, was '4.3.1'|
+|sweeper|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |swig|4.4.1|4.5.1|app-devel|Compliance mode enabled, was '4.5.1'|
 |symbols-nerd-font|3.5.0|3.5.1|desktop-fonts|Compliance mode enabled, was '3.5.1'|
 |synaptic|0.91.7|0.92|app-admin|Compliance mode enabled, was '0.92'|
@@ -2426,6 +2676,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |tde-i18n|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
 |tde-style-baghira|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
 |tde-style-domino|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
+|tde-style-ia-ora|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
 |tde-style-lipstik|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
 |tde-style-polyester|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
 |tde-style-qtcurve|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
@@ -2433,6 +2684,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |tdeaccessibility|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
 |tdeaddons|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
 |tdeadmin|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
+|tdeartwork|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
 |tdebase|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
 |tdebindings|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
 |tdedocker|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
@@ -2467,9 +2719,9 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |tecla|49.0|51.0|desktop-gnome|Compliance mode enabled, was '51.0'|
 |tectonic|0.12.0|0.17.0|app-doc|Compliance mode enabled, was '0.17.0'|
 |teeworlds|0.7.5<br>+git20250702|0.7.5|app-games|Compliance mode enabled, was '0.7.5'|
-|telegram-desktop|7.4.7|7.5.2|app-web|Compliance mode enabled, was '7.5.2'|
 |telepathy-glib|0.24.1|0.24.2|runtime-web|Compliance mode enabled, was '0.24.2'|
 |tellico-trinity|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
+|telly-skout|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |tepl|6.0.2|6.9.0|runtime-editors|Compliance mode enabled, was '6.9.0'|
 |termcolor|3.3.0|3.4.0|lang-python|Compliance mode enabled, was '3.4.0'|
 |terminator|2.1.5|2.1.6|desktop-gnome|Compliance mode enabled, was '2.1.6'|
@@ -2487,7 +2739,6 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |threadweaver-5|5.116.0|6.32.0|desktop-kde|Compliance mode enabled, was '6.32.0'|
 |throttled|0.11|0.14|app-utils|Compliance mode enabled, was '0.14'|
 |thunar|4.20.8|4.20.10|desktop-xfce|Compliance mode enabled, was '4.20.10'|
-|thunderbird|161.0|162.0|app-web|Compliance mode enabled, was '162.0'|
 |tig|2.5.12|2.6.1|app-utils|Compliance mode enabled, was '2.6.1'|
 |tilp|1.17|1.18|app-devices|Compliance mode enabled, was '1.18'|
 |timeshift|24.06.6|26.11.2|app-utils|Compliance mode enabled, was '26.11.2'|
@@ -2503,6 +2754,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |tlp|1.9.1|1.11.0|app-admin|Compliance mode enabled, was '1.11.0'|
 |tmux|3.8|3.8a|app-utils|Compliance mode enabled, was '3.8a'<br>Possible downgrade from the current version (3.8 -> 3.8a)|
 |tofrodos|1.7.13|2.1.1|app-utils|Compliance mode enabled, was '2.1.1'|
+|tokodon|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |tomli|2.4.1|2.5.0|lang-python|Compliance mode enabled, was '2.5.0'|
 |tomlkit|0.15.1|0.15.3|lang-python|Compliance mode enabled, was '0.15.3'|
 |topgrade|16.2.1|18.0.0|app-admin|Compliance mode enabled, was '18.0.0'|
@@ -2546,6 +2798,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |twin-style-fahrenheit|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
 |twin-style-machbunt|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
 |twisted|26.4.0|26.10.0|lang-python|Compliance mode enabled, was '26.10.0'|
+|twm|1.0.11|1.0.13.1|desktop-wm|Compliance mode enabled, was '1.0.13.1'|
 |twolame|0.3.13|0.4.0|app-multimedia|Compliance mode enabled, was '0.4.0'|
 |twolame+32|0.3.13|0.4.0|runtime-optenv32|Compliance mode enabled, was '0.4.0'|
 |txaio|26.6.1|26.11.1|lang-python|Compliance mode enabled, was '26.11.1'|
@@ -2567,6 +2820,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |uharfbuzz|0.56.0|0.57.0|lang-python|Compliance mode enabled, was '0.57.0'|
 |uhttpmock|0.5.3|0.11.0|runtime-web|Compliance mode enabled, was '0.11.0'|
 |ujson|5.13.0|6.1.0|lang-python|Compliance mode enabled, was '6.1.0'|
+|umbrello|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |uml-utilities|20070815.4|20070815.4.orig|app-utils|Compliance mode enabled, was '20070815.4.orig'<br>Possible downgrade from the current version (20070815.4 -> 20070815.4.orig)|
 |un-fonts|1.0.2|1.0.2+080608|desktop-fonts|Compliance mode enabled, was '1.0.2-080608'|
 |unace|2.5|2.5.orig|app-utils|Compliance mode enabled, was '2.5.orig'<br>Possible downgrade from the current version (2.5 -> 2.5.orig)|
@@ -2589,10 +2843,10 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |util-linux|2.42.3|2.42.4|app-utils|Compliance mode enabled, was '2.42.4'|
 |util-linux+32|2.42.3|2.42.4|runtime-optenv32|Compliance mode enabled, was '2.42.4'|
 |util-macros|1.20.1|1.20.2|runtime-display|Compliance mode enabled, was '1.20.2'|
-|uv|0.13.10|0.13.13|lang-python|Compliance mode enabled, was '0.13.13'|
+|uv|0.13.10|0.13.14|lang-python|Compliance mode enabled, was '0.13.14'|
 |uwsm|0.27.1|0.27.3|desktop-displaymanagers|Compliance mode enabled, was '0.27.3'|
 |v2ray|5.57.0|5.57.2|app-proxy|Compliance mode enabled, was '5.57.2'|
-|v2ray-rules-dat|202601042214|202612092204|runtime-data|Compliance mode enabled, was '202612092204'<br>Versions not comparable: `202601042214` and `202612092204`|
+|v2ray-rules-dat|202601042214|202612102204|runtime-data|Compliance mode enabled, was '202612102204'<br>Versions not comparable: `202601042214` and `202612102204`|
 |v2raya|2.2.7.5|2.5.17|app-proxy|Compliance mode enabled, was '2.5.17'|
 |v4l-utils|1.22.1|1.32.0|app-multimedia|Compliance mode enabled, was '1.32.0'|
 |v4l-utils+32|1.22.1|1.32.0|runtime-optenv32|Compliance mode enabled, was '1.32.0'|
@@ -2615,10 +2869,10 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |vhs|0.11.0|2.0.0|app-utils|Compliance mode enabled, was '2.0.0'|
 |vid.stab|0.98b|1.1.2|runtime-multimedia|Compliance mode enabled, was '1.1.2'|
 |vigra|1.12.3|1.12.4|runtime-scientific|Compliance mode enabled, was '1-12-4'|
-|vim|9.2.1434|9.2.1509|app-editors|Compliance mode enabled, was '9.2.1509'|
+|vim|9.2.1434|9.2.1514|app-editors|Compliance mode enabled, was '9.2.1514'|
 |virtiofsd|1.13.2|1.15.0|app-virtualization|Compliance mode enabled, was '1.15.0'|
 |virtualbox|7.2.18|7.2.22|app-virtualization|Compliance mode enabled, was '7.2.22'|
-|virtualenv|21.7.4|21.17.2|lang-python|Compliance mode enabled, was '21.17.2'|
+|virtualenv|21.7.4|21.17.3|lang-python|Compliance mode enabled, was '21.17.3'|
 |vkd3d|1.18|2.2|runtime-display|Compliance mode enabled, was '2.2'|
 |vkd3d+32|1.18|2.2|runtime-optenv32|Compliance mode enabled, was '2.2'|
 |vkpeak|20260112|20260527|app-utils|Compliance mode enabled, was '20260527'|
@@ -2630,12 +2884,11 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |vpnc|0.5.3<br>+git20241220|0.5.3|app-network|Compliance mode enabled, was '0.5.3'|
 |vpnc-scripts|0<br>+git20250727|9.21|app-network|Compliance mode enabled, was '9.21'|
 |vrms|1.34|1.36|app-utils|Compliance mode enabled, was '1.36'|
-|vscode|1.149.1|1.150.0|app-editors|Compliance mode enabled, was '1.150.0'|
 |vscodium|1.143.17183|1.143.17232|app-editors|Compliance mode enabled, was '1.143.17232'|
 |vte|0.82.3|0.84.3|runtime-desktop|Compliance mode enabled, was '0.84.3'|
 |vulkan-extensionlayer|1.4.363.0|1.4.370|runtime-display|Compliance mode enabled, was '1.4.370'|
-|vulkan-headers|1.4.363.0|1.4.370|runtime-display|Compliance mode enabled, was '1.4.370'|
-|vulkan-headers+32|1.4.363.0|1.4.370|runtime-optenv32|Compliance mode enabled, was '1.4.370'|
+|vulkan-headers|1.4.363.0|1.4.371|runtime-display|Compliance mode enabled, was '1.4.371'|
+|vulkan-headers+32|1.4.363.0|1.4.371|runtime-optenv32|Compliance mode enabled, was '1.4.371'|
 |vulkan-loader|1.4.363.0|1.4.370|runtime-display|Compliance mode enabled, was '1.4.370'|
 |vulkan-loader+32|1.4.363.0|1.4.370|runtime-optenv32|Compliance mode enabled, was '1.4.370'|
 |vulkan-tools|1.4.363.0|1.4.370|app-utils|Compliance mode enabled, was '1.4.370'|
@@ -2657,6 +2910,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |wayland-utils|1.2.0|1.3.0|app-utils|Compliance mode enabled, was '1.3.0'|
 |waylandpp|1.0.0|1.0.1|runtime-display|Compliance mode enabled, was '1.0.1'|
 |waylyrics|0.4.0|0.4.6|app-multimedia|Compliance mode enabled, was '0.4.6'|
+|wcslib|8.5|8.10|runtime-scientific|Compliance mode enabled, was '8.10'|
 |wcwidth|0.8.3|0.9.6|lang-python|Compliance mode enabled, was '0.9.6'|
 |websocket-client|1.9.0|1.9.2|lang-python|Compliance mode enabled, was '1.9.2'|
 |websocketpp|0.8.2<br>+git20220524|0.8.2|runtime-web|Compliance mode enabled, was '0.8.2'|
@@ -2673,7 +2927,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |windowmaker|0.95.9<br>+git20220812|0.96.0|desktop-wm|Compliance mode enabled, was '0.96.0'|
 |wireless-regdb|2026.02.04|2026.09.03|app-network|Compliance mode enabled, was '2026.09.03'|
 |wireless-tools|30.pre9|29|app-network|Compliance mode enabled, was '29'<br>Possible downgrade from the current version (30.pre9 -> 29)|
-|wireplumber|0.5.19|0.5.20|app-multimedia|Compliance mode enabled, was '0.5.20'|
+|wireplumber|0.5.19|0.5.21|app-multimedia|Compliance mode enabled, was '0.5.21'|
 |wireshark|4.6.9|5.0.0|app-network|Compliance mode enabled, was '5.0.0'|
 |witr|0.3.3|0.4.0|app-utils|Compliance mode enabled, was '0.4.0'|
 |woff2|1.0.2|1.0.3|desktop-fonts|Compliance mode enabled, was '1.0.3'|
@@ -2757,6 +3011,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |xz|5.8.4|5.8.5|app-utils|Compliance mode enabled, was '5.8.5'|
 |xz+32|5.8.4|5.8.5|runtime-optenv32|Compliance mode enabled, was '5.8.5'|
 |yad|14.0|15.0|app-utils|Compliance mode enabled, was '15.0'|
+|yakuake|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |yakuake-trinity|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
 |yaml|0.2.5|0.2.7|runtime-common|Compliance mode enabled, was '0.2.7'|
 |yara|4.5.3|4.6.0|app-utils|Compliance mode enabled, was '4.6.0'|
@@ -2770,11 +3025,13 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |yq|4.53.3|4.54.3|app-devel|Compliance mode enabled, was '4.54.3'|
 |yt-dlp-ejs|0.8.0|0.9.0|lang-python|Compliance mode enabled, was '0.9.0'|
 |yubikey-manager|5.9.2|6.0.0~b1|app-devices|Compliance mode enabled, was '6.0.0b1'|
+|yubioath-flutter|7.4.1|7.5.1|app-devices|Compliance mode enabled, was '7.5.1'|
 |z3|5.4.2|5.5.0|app-devel|Compliance mode enabled, was '5.5.0'|
+|zanshin|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |zbar|0.23.93|0.23.95|app-utils|Compliance mode enabled, was '0.23.95'|
 |zc-lockfile|4.0|4.1|lang-python|Compliance mode enabled, was '4.1'|
 |zeal|0.9.1|0.9.2|app-doc|Compliance mode enabled, was '0.9.2'|
-|zen-browser|1.24.3~beta|1.25.1b|app-web|Compliance mode enabled, was '1.25.1b'|
+|zen-browser|1.25.1~beta|1.26b|app-web|Compliance mode enabled, was '1.26b'|
 |zeroconf|0.150.0|1.0.1|lang-python|Compliance mode enabled, was '1.0.1'|
 |zerotier-one|1.14.2|1.16.2|app-network|Compliance mode enabled, was '1.16.2'|
 |zfs|2.4.4|2.4.5|app-admin|Compliance mode enabled, was '2.4.5'|
