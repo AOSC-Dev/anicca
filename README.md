@@ -1,7 +1,7 @@
 # Anicca
 This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 ## Result
-![Relative date](https://img.shields.io/date/1797774964?label=Updated)
+![Relative date](https://img.shields.io/date/1797789869?label=Updated)
 | Package | Repo Version | New Version | Category | Warnings |
 |---------|--------------|-------------|------|----------|
 |a2ps|4.15.7|4.15.8|app-doc|Compliance mode enabled, was '4.15.8'|
@@ -327,6 +327,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |containerd|2.3.2|2.4.3|app-containers|Compliance mode enabled, was '2.4.3'|
 |containers-common|0.69.0|1.0.1|runtime-containers||
 |convertall|0.7.5|1.0.3|app-utils|Compliance mode enabled, was '1.0.3'|
+|coolercontrol|5.2.0|5.2.1|app-utils|Compliance mode enabled, was '5.2.1'|
 |coreboot-utils|24.08|26.12|app-admin|Compliance mode enabled, was '26.12'|
 |corefreq|2.1.2|2.1.7|app-utils|Compliance mode enabled, was '2.1.7'|
 |coreutils|9.11|9.12|app-utils|Compliance mode enabled, was '9.12'|
@@ -481,12 +482,13 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |dulwich|1.2.4|1.2.22|app-vcs|Compliance mode enabled, was '1.2.22'|
 |dune|3.24.2|3.25.0|lang-ocaml|Compliance mode enabled, was '3.25.0'|
 |duplicity|3.1.0|3.2.2|app-utils|Compliance mode enabled, was '3.2.2'|
-|dux-calendar|2.1.2|2.2.1|app-utils|Compliance mode enabled, was '2.2.1'|
-|dux-files|2.1.2|2.2.1|app-utils|Compliance mode enabled, was '2.2.1'|
-|dux-gop|2.1.1|2.2.1|app-utils|Compliance mode enabled, was '2.2.1'|
-|dux-greeter|2.1.2|2.2.1|desktop-displaymanagers|Compliance mode enabled, was '2.2.1'|
-|dux-search|2.1.1|2.2.1|app-utils|Compliance mode enabled, was '2.2.1'|
-|dux-shell|2.1.2|2.2.1|runtime-desktop|Compliance mode enabled, was '2.2.1'|
+|dux-calendar|2.2.0|2.2.1|app-utils|Compliance mode enabled, was '2.2.1'|
+|dux-files|2.2.0|2.2.1|app-utils|Compliance mode enabled, was '2.2.1'|
+|dux-gop|2.2.0|2.2.1|app-utils|Compliance mode enabled, was '2.2.1'|
+|dux-greeter|2.2.0|2.2.1|desktop-displaymanagers|Compliance mode enabled, was '2.2.1'|
+|dux-qt-runtime|0.4.86|0.4.88|runtime-desktop|Compliance mode enabled, was '0.4.88'|
+|dux-search|2.2.0|2.2.1|app-utils|Compliance mode enabled, was '2.2.1'|
+|dux-shell|2.2.0|2.2.1|runtime-desktop|Compliance mode enabled, was '2.2.1'|
 |dvc-objects|5.2.0|5.3.1|app-vcs|Compliance mode enabled, was '5.3.1'|
 |dvc-studio-client|0.22.0|0.24.0|app-vcs|Compliance mode enabled, was '0.24.0'|
 |dynamorio|10.0.0|11.3.0+1|app-devel|Compliance mode enabled, was '11.3.0-1'|
@@ -860,6 +862,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |hwinfo|25.0|26.0|app-utils|Compliance mode enabled, was '26.0'|
 |hwloc|2.10.0|2.16.0|app-admin|Compliance mode enabled, was '2.16.0'|
 |hyperfine|1.20.0|2.0.0|app-devel|Compliance mode enabled, was '2.0.0'|
+|hyperframe|6.1.0|6.2.0|lang-python|Compliance mode enabled, was '6.2.0'|
 |hyphen|2.8.8|2.8.10|app-i18n|Compliance mode enabled, was '2.8.10'|
 |hysteria|2.8.1|2.14.1|app-proxy|Compliance mode enabled, was '2.14.1'|
 |i2pd|2.60.0|3.0.0.1|app-web|Compliance mode enabled, was '3.0.0.1'|
@@ -1918,9 +1921,6 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |nlopt|2.10.0|2.11.0|runtime-scientific|Compliance mode enabled, was '2.11.0'|
 |nmap|7.991|7.993|app-network|Compliance mode enabled, was '7.993'|
 |nng|1.10.1|2.1.0|runtime-network|Compliance mode enabled, was '2.1.0'|
-|noctalia-greeter|1.7.2|1.7.3|desktop-displaymanagers|Compliance mode enabled, was '1.7.3'|
-|noctalia-shell|5.7.0|5.8.0|runtime-desktop|Compliance mode enabled, was '5.8.0'|
-|nodejs-26|26.15.0|26.15.1|lang-js|Compliance mode enabled, was '26.15.1'|
 |noip|2.1.9|3.3.0|app-network|Compliance mode enabled, was '3.3.0'|
 |nokogiri|1.18.10|1.19.7|lang-ruby|Compliance mode enabled, was '1.19.7'|
 |nomino|1.3.1|1.6.4|app-utils|Compliance mode enabled, was '1.6.4'|
@@ -2101,7 +2101,9 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |perl-datetime-locale|1.45|1.47|lang-perl|Compliance mode enabled, was '1.47'|
 |perl-datetime-timezone|2.68|2.72|lang-perl|Compliance mode enabled, was '2.72'|
 |perl-dbd-mysql|4.055|5.014|lang-perl|Compliance mode enabled, was '5.014'|
+|perl-dbd-sqlite|1.78|1.79|lang-perl|Compliance mode enabled, was '1.79'|
 |perl-dbi|1.654|1.656|lang-perl|Compliance mode enabled, was '1.656'|
+|perl-email-mime-contenttype|1.028|1.029|lang-perl|Compliance mode enabled, was '1.029'|
 |perl-error|0.17030|0.17032|lang-perl|Compliance mode enabled, was '0.17032'|
 |perl-exception-class|1.45|1.46|lang-perl|Compliance mode enabled, was '1.46'|
 |perl-font-ttf|1.06|1.07|lang-perl|Compliance mode enabled, was '1.07'|
@@ -2274,7 +2276,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |pydantic-core|2.46.4|2.50.5|lang-python|Compliance mode enabled, was '2.50.5'|
 |pyflakes|3.4.0|4.1.0|lang-python|Compliance mode enabled, was '4.1.0'|
 |pygame-sdl2|8.3.7.25031702|7.8.1.24090402|lang-python|Compliance mode enabled, was '7.8.1.24090402'<br>Possible downgrade from the current version (8.3.7.25031702 -> 7.8.1.24090402)|
-|pygit2|1.20.0|1.21.0|lang-python|Compliance mode enabled, was '1.21.0'|
+|pygit2|1.20.0|1.21.1|lang-python|Compliance mode enabled, was '1.21.1'|
 |pyglet|2.1.16|2.1.19|lang-python|Compliance mode enabled, was '2.1.19'|
 |pygobject-3|3.57.1|3.58.2|lang-python|Compliance mode enabled, was '3.58.2'|
 |pygraphviz|1.14|2.0.4|lang-python|Compliance mode enabled, was '2.0.4'|
@@ -2494,7 +2496,6 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |s3fs|2026.7.0|2026.9.0|lang-python|Compliance mode enabled, was '2026.9.0'|
 |s3transfer|0.19.2|0.19.4|lang-python|Compliance mode enabled, was '0.19.4'|
 |sagemath|10.7|10.10|app-scientific|Compliance mode enabled, was '10.10'|
-|samba|4.25.3|4.25.4|app-network|Compliance mode enabled, was '4.25.4'|
 |sanlock|3.8.5|5.1.1|app-admin|Compliance mode enabled, was '5.1.1'|
 |sassc|3.6.1|3.6.2|app-devel|Compliance mode enabled, was '3.6.2'|
 |sbc|2.0|2.2|app-multimedia|Compliance mode enabled, was '2.2'|
@@ -2620,7 +2621,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |sqlcipher|4.5.6|4.22.0|app-database|Compliance mode enabled, was '4.22.0'|
 |sqlglot|30.21.0|30.41.0|lang-python|Compliance mode enabled, was '30.41.0'|
 |sqlite|3550000|3.55.0|app-database|Possible downgrade from the current version (3550000 -> 3.55.0)|
-|sqlite+32|3530300|3.55.0|runtime-optenv32|Possible downgrade from the current version (3530300 -> 3.55.0)|
+|sqlite+32|3550000|3.55.0|runtime-optenv32|Possible downgrade from the current version (3550000 -> 3.55.0)|
 |sqlitebrowser|3.12.1|3.13.1|app-database|Compliance mode enabled, was '3.13.1'|
 |sqlmap|1.10.8|1.10.12|app-penetration|Compliance mode enabled, was '1.10.12'|
 |sqlparse|0.6.0|0.6.1|lang-python|Compliance mode enabled, was '0.6.1'|
@@ -2677,7 +2678,6 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |taglib+32|2.2.1|2.3.2|runtime-optenv32|Compliance mode enabled, was '2.3.2'|
 |tagparser|11.5.1|12.5.4|runtime-multimedia|Compliance mode enabled, was '12.5.4'|
 |tailscale|1.106.5|1.106.7|app-network|Compliance mode enabled, was '1.106.7'|
-|talloc|2.5.0|2.6.0|runtime-common|Compliance mode enabled, was '2.6.0'|
 |tango-icon-theme|0.9.0|0.8.90|desktop-themes|Compliance mode enabled, was '0.8.90'<br>Possible downgrade from the current version (0.9.0 -> 0.8.90)|
 |tarsnap|1.0.39|1.0.41|app-admin|Compliance mode enabled, was '1.0.41'|
 |tastymenu-trinity|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
@@ -3069,4 +3069,4 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |zvm|0.8.21|0.9.7|lang-ziglang|Compliance mode enabled, was '0.9.7'|
 |zxing-cpp|3.2.0|3.2.2|app-utils|Compliance mode enabled, was '3.2.2'|
 |zxtune|5101|5112|app-multimedia|Compliance mode enabled, was '5112'|
-|zziplib|0.13.75|0.13.80|runtime-common|Compliance mode enabled, was '0.13.80'|
+|zziplib|0.13.75|0.13.81|runtime-common|Compliance mode enabled, was '0.13.81'|
