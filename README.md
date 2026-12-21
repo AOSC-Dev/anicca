@@ -1,7 +1,7 @@
 # Anicca
 This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 ## Result
-![Relative date](https://img.shields.io/date/1797801235?label=Updated)
+![Relative date](https://img.shields.io/date/1797814361?label=Updated)
 | Package | Repo Version | New Version | Category | Warnings |
 |---------|--------------|-------------|------|----------|
 |a2ps|4.15.7|4.15.8|app-doc|Compliance mode enabled, was '4.15.8'|
@@ -64,7 +64,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |ansible|14.4.0|2.22.1|app-admin|Compliance mode enabled, was '2.22.1'<br>Possible downgrade from the current version (14.4.0 -> 2.22.1)|
 |ansible-core|2.21.4|2.22.1|app-admin|Compliance mode enabled, was '2.22.1'|
 |antiword|0.37|0.38.2|app-utils|Compliance mode enabled, was '0.38.2'|
-|anubis|1.28.2|1.29.0|app-web|Compliance mode enabled, was '1.29.0'|
+|anubis|1.28.2|1.29.1|app-web|Compliance mode enabled, was '1.29.1'|
 |anyio|4.14.2|4.16.0|lang-python|Compliance mode enabled, was '4.16.0'|
 |aom|3.15.2|3.15.3|runtime-multimedia|Compliance mode enabled, was '3.15.3'|
 |aosc-community-wallpapers-extras-2023|2023.10.1|2026.06.2|desktop-themes|Compliance mode enabled, was '2026.06.2'|
@@ -1067,7 +1067,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |kdsoap|2.2.0|2.3.0|runtime-network|Compliance mode enabled, was '2.3.0'|
 |keditbookmarks|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |keep-trinity|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
-|kernel-tools|7.1.13|7.3|app-admin|Compliance mode enabled, was '7.3'|
+|kernel-tools|7.1.13|7.4|app-admin|Compliance mode enabled, was '7.4'|
 |keximdb-trinity|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
 |keyd|2.5.0|2.6.0|app-utils|Compliance mode enabled, was '2.6.0'|
 |keysmith|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
@@ -1651,16 +1651,16 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |lincity-ng|2.14.2|2.15.0|app-games|Compliance mode enabled, was '2.15.0'|
 |linux+api|6.18.35|6.18.70|core-devel|Compliance mode enabled, was '6.18.70'|
 |linux+api+32|6.12.7|6.12.123|runtime-optenv32|Compliance mode enabled, was '6.12.123'|
-|linux+kernel|7.1.13|7.3|runtime-kernel|Compliance mode enabled, was '7.3'|
-|linux+kernel+2k0300|6.12.117|7.3|runtime-kernel|Compliance mode enabled, was '7.3'|
-|linux+kernel+asahi|7.1.13|7.3|runtime-kernel|Compliance mode enabled, was '7.3'|
-|linux+kernel+rc|7.1.0|7.3|runtime-kernel|Compliance mode enabled, was '7.3'|
-|linux+kernel+vanillarc|7.1.0|7.3|runtime-kernel|Compliance mode enabled, was '7.3'|
+|linux+kernel|7.1.13|7.4|runtime-kernel|Compliance mode enabled, was '7.4'|
+|linux+kernel+2k0300|6.12.117|7.4|runtime-kernel|Compliance mode enabled, was '7.4'|
+|linux+kernel+asahi|7.1.13|7.4|runtime-kernel|Compliance mode enabled, was '7.4'|
+|linux+kernel+rc|7.1.0|7.4|runtime-kernel|Compliance mode enabled, was '7.4'|
+|linux+kernel+vanillarc|7.1.0|7.4|runtime-kernel|Compliance mode enabled, was '7.4'|
 |linux-firmware|20260519|20261124|runtime-kernel||
-|linux-kernel|7.1.13|7.3|runtime-kernel|Compliance mode enabled, was '7.3'|
-|linux-kernel-2k0300|6.12.117|7.3|runtime-kernel|Compliance mode enabled, was '7.3'|
-|linux-kernel-rc|7.1.0|7.3|runtime-kernel|Compliance mode enabled, was '7.3'|
-|linux-kernel-vanillarc|7.1.0|7.3|runtime-kernel|Compliance mode enabled, was '7.3'|
+|linux-kernel|7.1.13|7.4|runtime-kernel|Compliance mode enabled, was '7.4'|
+|linux-kernel-2k0300|6.12.117|7.4|runtime-kernel|Compliance mode enabled, was '7.4'|
+|linux-kernel-rc|7.1.0|7.4|runtime-kernel|Compliance mode enabled, was '7.4'|
+|linux-kernel-vanillarc|7.1.0|7.4|runtime-kernel|Compliance mode enabled, was '7.4'|
 |linux-pam|1.7.2|1.7.4|app-admin|Compliance mode enabled, was '1.7.4'|
 |linuxsampler|2.4.2|2.5.0|runtime-multimedia|Compliance mode enabled, was '2.5.0'|
 |linyaps|1.12.3|1.14.5|app-admin|Compliance mode enabled, was '1.14.5'|
@@ -1693,7 +1693,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |lsd|1.1.5|1.2.0|app-utils|Compliance mode enabled, was '1.2.0'|
 |lskat|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |lsof|4.99.5|4.99.7|app-utils|Compliance mode enabled, was '4.99.7'|
-|lsp-plugins|1.2.25|1.2.37|app-multimedia|Compliance mode enabled, was '1.2.37'|
+|lsp-plugins|1.2.25|1.2.38|app-multimedia|Compliance mode enabled, was '1.2.38'|
 |lsscsi|0.32|0.33|app-utils|Compliance mode enabled, was '0.33'|
 |lttng-tools|2.14.0|2.16.1|runtime-common|Compliance mode enabled, was '2.16.1'|
 |lttng-ust|2.15.2|2.16.0|runtime-common|Compliance mode enabled, was '2.16.0'|
@@ -1804,6 +1804,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |mesa+32|26.2.6|26.3.2|runtime-optenv32||
 |mesa-amber|21.3.9|26.3.2|runtime-display|Compliance mode enabled, was '26.3.2'|
 |mesen|0.9.9|2.1.1|app-games|Compliance mode enabled, was '2.1.1'|
+|meson|1.12.1|1.13.0|app-devel|Compliance mode enabled, was '1.13.0'|
 |meson-python|0.20.0|0.22.1|lang-python|Compliance mode enabled, was '0.22.1'|
 |messagelib|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |metasploit-framework|6.5.3|6.5.15|app-penetration|Compliance mode enabled, was '6.5.15'|
@@ -1833,7 +1834,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |moodbar|1.3.0|1.4.0|app-multimedia|Compliance mode enabled, was '1.4.0'|
 |more-itertools|10.7.0|11.2.1|lang-python|Compliance mode enabled, was '11.2.1'|
 |moreutils|0.69|0.70|app-utils|Compliance mode enabled, was '0.70'|
-|motif|2.3.8<br>+git20230216|2.5.2|runtime-desktop|Compliance mode enabled, was '2.5.2'|
+|motif|2.3.8<br>+git20230216|2.6.0|runtime-desktop|Compliance mode enabled, was '2.6.0'|
 |movit|1.7.2|1.7.3|runtime-multimedia|Compliance mode enabled, was '1.7.3'|
 |mp4v2|4.1.6|2.1.3|app-multimedia|Compliance mode enabled, was '2.1.3'<br>Possible downgrade from the current version (4.1.6 -> 2.1.3)|
 |mp4v2+32|4.1.3|2.1.3|runtime-optenv32|Compliance mode enabled, was '2.1.3'<br>Possible downgrade from the current version (4.1.3 -> 2.1.3)|
@@ -2412,7 +2413,6 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |rocm-clr|10.2|10.4.63520|runtime-rocm|Compliance mode enabled, was '10.4.63520'|
 |rocm-cmake|10.2|20250912.42|runtime-rocm|Compliance mode enabled, was '20250912-42'|
 |rocm-comgr|10.2|20250912.42|runtime-rocm|Compliance mode enabled, was '20250912-42'|
-|rocm-composable-kernel|10.2|7.14.0|runtime-rocm|Compliance mode enabled, was '7.14.0'<br>Possible downgrade from the current version (10.2 -> 7.14.0)|
 |rocm-core|10.2|10.4.63520|runtime-rocm|Compliance mode enabled, was '10.4.63520'|
 |rocm-cuid|10.2|10.4.63520|runtime-rocm|Compliance mode enabled, was '10.4.63520'|
 |rocm-device-libs|10.2|20250912.42|runtime-rocm|Compliance mode enabled, was '20250912-42'|
@@ -2734,7 +2734,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |tdmtheme|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
 |tea|0.15.1|0.16.0|app-devel|Compliance mode enabled, was '0.16.0'|
 |tealdeer|1.8.1|1.9.1|app-doc|Compliance mode enabled, was '1.9.1'|
-|teams-for-linux|2.2.1|2.35.1|app-web|Compliance mode enabled, was '2.35.1'|
+|teams-for-linux|2.2.1|2.36.0|app-web|Compliance mode enabled, was '2.36.0'|
 |tecla|49.0|51.0|desktop-gnome|Compliance mode enabled, was '51.0'|
 |tectonic|0.12.0|0.17.0|app-doc|Compliance mode enabled, was '0.17.0'|
 |teeworlds|0.7.5<br>+git20250702|0.7.5|app-games|Compliance mode enabled, was '0.7.5'|
