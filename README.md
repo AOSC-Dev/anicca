@@ -1,7 +1,7 @@
 # Anicca
 This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 ## Result
-![Relative date](https://img.shields.io/date/1798167131?label=Updated)
+![Relative date](https://img.shields.io/date/1798191619?label=Updated)
 | Package | Repo Version | New Version | Category | Warnings |
 |---------|--------------|-------------|------|----------|
 |a2ps|4.15.7|4.15.8|app-doc|Compliance mode enabled, was '4.15.8'|
@@ -448,7 +448,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |docker-compose|5.5.0|5.8.1|app-containers|Compliance mode enabled, was '5.8.1'|
 |docutils|0.23|0.23.2|lang-python|Compliance mode enabled, was '0.23.2'|
 |dolphin|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
-|dolphin-emu|2606|2609b|app-games|Compliance mode enabled, was '2609b'|
+|dolphin-emu|2606|2612|app-games|Compliance mode enabled, was '2612'|
 |dolphin-plugins|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |dolphin-trinity|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
 |dos2unix|7.5.3|7.5.8|app-utils|Compliance mode enabled, was '7.5.8'|
@@ -786,6 +786,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |heroicgameslauncher|2.22.1|2.22.4|app-games|Compliance mode enabled, was '2.22.4'|
 |hfsprogs|332.25|757|app-admin|Compliance mode enabled, was '757'|
 |hidapi|0.14.0|0.16.0|runtime-devices|Compliance mode enabled, was '0.16.0'|
+|highlight|4.20|3.57.1|app-devel|Compliance mode enabled, was '3.57.1'<br>Possible downgrade from the current version (4.20 -> 3.57.1)|
 |hivex|1.3.24|1.3.26|app-admin|Compliance mode enabled, was '1.3.26'|
 |hmcl|3.17.3|3.18.0.370|app-games|Compliance mode enabled, was '3.18.0.370'|
 |hostapd|2.12|2.12.2|app-network|Compliance mode enabled, was '2.12.2'|
@@ -810,7 +811,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |hyphen|2.8.8|2.8.10|app-i18n|Compliance mode enabled, was '2.8.10'|
 |hysteria|2.8.1|2.14.1|app-proxy|Compliance mode enabled, was '2.14.1'|
 |i2pd|2.60.0|3.0.0.1|app-web|Compliance mode enabled, was '3.0.0.1'|
-|iana-etc|20260310|20261224|runtime-data|Compliance mode enabled, was '20261224'|
+|iana-etc|20260310|20261225|runtime-data|Compliance mode enabled, was '20261225'|
 |ibm-plex-fonts|6.4.0|6.4.2|desktop-fonts|Compliance mode enabled, was '6.4.2'|
 |ibus-anthy|1.5.13|1.5.18|app-i18n|Compliance mode enabled, was '1.5.18'|
 |ibus-chewing|2.1.7|2.2.0|app-i18n|Compliance mode enabled, was '2.2.0'|
@@ -1589,7 +1590,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |linux+kernel+asahi|7.1.13|7.4|runtime-kernel|Compliance mode enabled, was '7.4'|
 |linux+kernel+rc|7.1.0|7.4|runtime-kernel|Compliance mode enabled, was '7.4'|
 |linux+kernel+vanillarc|7.1.0|7.4|runtime-kernel|Compliance mode enabled, was '7.4'|
-|linux-firmware|20260519|20261124|runtime-kernel||
+|linux-firmware|20260519|20261224|runtime-kernel||
 |linux-kernel|7.1.13|7.4|runtime-kernel|Compliance mode enabled, was '7.4'|
 |linux-kernel-2k0300|6.12.117|7.4|runtime-kernel|Compliance mode enabled, was '7.4'|
 |linux-kernel-rc|7.1.0|7.4|runtime-kernel|Compliance mode enabled, was '7.4'|
@@ -2128,7 +2129,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |plymouth|24.004.60|26.134.222|app-admin|Compliance mode enabled, was '26.134.222'|
 |plymouth-kcm|6.7.6|6.8.4|desktop-kde|Compliance mode enabled, was '6.8.4'|
 |pmac-utils|1.1.3|1.1.3.orig|app-admin|Compliance mode enabled, was '1.1.3.orig'<br>Possible downgrade from the current version (1.1.3 -> 1.1.3.orig)|
-|pnpm|12.24.0|12.30.1|lang-js|Compliance mode enabled, was '12.30.1'|
+|pnpm|12.24.0|12.31.0|lang-js|Compliance mode enabled, was '12.31.0'|
 |po-debconf|1.0.21|1.0.22|app-admin|Compliance mode enabled, was '1.0.22'|
 |pocketsphinx|5.0.4|0.8|app-utils|Compliance mode enabled, was '0.8'<br>Possible downgrade from the current version (5.0.4 -> 0.8)|
 |poco|1.14.1|1.15.4|runtime-network|Compliance mode enabled, was '1.15.4'|
@@ -2494,6 +2495,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |skanlite|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |skanpage|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |skate|1.0.1|1.1.0|app-utils|Compliance mode enabled, was '1.1.0'|
+|skopeo|1.22.0|1.25.2|app-containers|Compliance mode enabled, was '1.25.2'|
 |sleepy-launcher|1.9.3|1.9.4|app-games|Compliance mode enabled, was '1.9.4'|
 |slick-greeter|2.2.2|2.2.15|desktop-displaymanagers|Compliance mode enabled, was '2.2.15'|
 |slirp4netns|1.2.2|1.3.8|app-admin|Compliance mode enabled, was '1.3.8'|
@@ -2585,7 +2587,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |suil|0.10.20|0.10.22|runtime-multimedia|Compliance mode enabled, was '0.10.22'|
 |suitesparse|7.6.1|7.14.1|runtime-scientific|Compliance mode enabled, was '7.14.1'|
 |sunpinyin|3.0.0~rc2|2.0.3-rel-1|app-i18n|Compliance mode enabled, was '2.0.3-rel-1'<br>Possible downgrade from the current version (3.0.0~rc2 -> 2.0.3-rel-1)|
-|sunshine|2026.914.233613|2026.1224.202052|app-multimedia|Compliance mode enabled, was '2026.1224.202052'|
+|sunshine|2026.914.233613|2026.1225.24740|app-multimedia|Compliance mode enabled, was '2026.1225.24740'|
 |sunxi-tools|1.4.2<br>+git20220729|1.4.2|app-devel|Compliance mode enabled, was '1.4.2'|
 |superslicer|2.7.61.10|2.7.63.5-citest|app-creativity|Compliance mode enabled, was '2.7.63.5-citest'|
 |supertux|0.7.0|0.7.0.2|app-games|Compliance mode enabled, was '0.7.0.2'|
@@ -2827,6 +2829,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |volk|2.5.0|3.3.0|runtime-common|Compliance mode enabled, was '3.3.0'|
 |volk-meta-loader|1.4.363.0|1.4.370.0|runtime-display|Compliance mode enabled, was '1.4.370.0'|
 |volk-meta-loader+32|1.4.363.0|1.4.370.0|runtime-optenv32|Compliance mode enabled, was '1.4.370.0'|
+|vpl-gpu-rt|26.4.4|26.4.5|runtime-multimedia|Compliance mode enabled, was '26.4.5'|
 |vpnc|0.5.3<br>+git20241220|0.5.3|app-network|Compliance mode enabled, was '0.5.3'|
 |vpnc-scripts|0<br>+git20250727|9.21|app-network|Compliance mode enabled, was '9.21'|
 |vrms|1.34|1.36|app-utils|Compliance mode enabled, was '1.36'|
