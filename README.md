@@ -1,7 +1,7 @@
 # Anicca
 This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 ## Result
-![Relative date](https://img.shields.io/date/1798422505?label=Updated)
+![Relative date](https://img.shields.io/date/1798448511?label=Updated)
 | Package | Repo Version | New Version | Category | Warnings |
 |---------|--------------|-------------|------|----------|
 |a2ps|4.15.7|4.15.8|app-doc|Compliance mode enabled, was '4.15.8'|
@@ -56,6 +56,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |angie|1.12.0|1.12.7|app-web|Compliance mode enabled, was '1.12.7'|
 |anime-games-launcher|2.3.1|2.4.0|app-games|Compliance mode enabled, was '2.4.0'|
 |anki|26.08.1|26.11|app-productivity|Compliance mode enabled, was '26.11'|
+|annotated-types|0.8.0|0.9.0|lang-python|Compliance mode enabled, was '0.9.0'|
 |annotations|0.2<br>+git20240216|0.2|app-devel|Compliance mode enabled, was '0.2'|
 |ansible|14.4.0|2.22.1|app-admin|Compliance mode enabled, was '2.22.1'<br>Possible downgrade from the current version (14.4.0 -> 2.22.1)|
 |ansible-core|2.21.4|2.22.1|app-admin|Compliance mode enabled, was '2.22.1'|
@@ -257,7 +258,6 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |chinadns-ng|2024.07.16|2025.08.09|app-web|Compliance mode enabled, was '2025.08.09'|
 |chiron-sans-hk|2.046|2.610|desktop-fonts|Compliance mode enabled, was '2.610'|
 |chisel|1.10.1|1.13.1|app-network|Compliance mode enabled, was '1.13.1'|
-|chmlib|0.40a|0.40|runtime-doc|Compliance mode enabled, was '0.40'|
 |chntpw|1.1|140201|app-utils|Compliance mode enabled, was '140201'|
 |chromaprint|1.6.0|1.6.2|runtime-multimedia|Compliance mode enabled, was '1.6.2'|
 |chromium|148.0.7778.180|159.0.8154.112|app-web|Compliance mode enabled, was '159.0.8154.112'|
@@ -1795,6 +1795,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |mstflint|4.34.1-2|4.38.1-1|app-admin||
 |mt-st|1.8|1.10|app-admin|Compliance mode enabled, was '1.10'|
 |mtd-utils|2.3.0|2.3.1|app-admin|Compliance mode enabled, was '2.3.1'|
+|mtools|4.0.50|4.0.51|app-admin|Compliance mode enabled, was '4.0.51'|
 |mtr|0.96|0.97|app-network|Compliance mode enabled, was '0.97'|
 |muffin|6.6.3|6.8.9|desktop-cinnamon|Compliance mode enabled, was '6.8.9'|
 |mujs|1.3.8|1.3.11|lang-js|Compliance mode enabled, was '1.3.11'|
@@ -2013,7 +2014,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |pcre2|10.48|10.50|runtime-common|Compliance mode enabled, was '10.50'|
 |pcre2+32|10.48|10.50|runtime-optenv32|Compliance mode enabled, was '10.50'|
 |pcsc-tools|1.7.3|1.7.5|app-devices|Compliance mode enabled, was '1.7.5'|
-|pcsx2|2.7.181|2.9.268|app-games||
+|pcsx2|2.7.181|2.9.269|app-games||
 |pd-mapper|1.0|1.2|runtime-admin|Compliance mode enabled, was '1.2'|
 |pdal|2.10.1|2.10.2|runtime-gis|Compliance mode enabled, was '2.10.2'|
 |pdfgrep|2.1.2|2.2.0|app-doc|Compliance mode enabled, was '2.2.0'|
@@ -2039,12 +2040,12 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |perl-datetime|1.66|1.68|lang-perl|Compliance mode enabled, was '1.68'|
 |perl-datetime-locale|1.45|1.47|lang-perl|Compliance mode enabled, was '1.47'|
 |perl-datetime-timezone|2.68|2.73|lang-perl|Compliance mode enabled, was '2.73'|
-|perl-dbd-mysql|4.055|5.014|lang-perl|Compliance mode enabled, was '5.014'|
+|perl-dbd-mysql|4.055|5.015|lang-perl|Compliance mode enabled, was '5.015'|
 |perl-dbd-sqlite|1.78|1.79|lang-perl|Compliance mode enabled, was '1.79'|
 |perl-dbi|1.654|1.656|lang-perl|Compliance mode enabled, was '1.656'|
-|perl-email-mime|1.954|1.955|lang-perl|Compliance mode enabled, was '1.955'|
-|perl-email-mime-contenttype|1.028|1.029|lang-perl|Compliance mode enabled, was '1.029'|
-|perl-email-simple|2.218|2.220|lang-perl|Compliance mode enabled, was '2.220'|
+|perl-email-mime|1.954|1.956|lang-perl|Compliance mode enabled, was '1.956'|
+|perl-email-mime-contenttype|1.028|1.030|lang-perl|Compliance mode enabled, was '1.030'|
+|perl-email-simple|2.218|2.221|lang-perl|Compliance mode enabled, was '2.221'|
 |perl-error|0.17030|0.17032|lang-perl|Compliance mode enabled, was '0.17032'|
 |perl-exception-class|1.45|1.46|lang-perl|Compliance mode enabled, was '1.46'|
 |perl-font-ttf|1.06|1.07|lang-perl|Compliance mode enabled, was '1.07'|
@@ -2061,7 +2062,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |perl-lwp-protocol-https|6.15|6.17|lang-perl|Compliance mode enabled, was '6.17'|
 |perl-mail-dkim|1.20240923|1.20261116|lang-perl|Compliance mode enabled, was '1.20261116'|
 |perl-mail-spf|3.20260331|3.20261105|lang-perl|Compliance mode enabled, was '3.20261105'|
-|perl-mime-lite|3.038|3.039|lang-perl|Compliance mode enabled, was '3.039'|
+|perl-mime-lite|3.038|3.040|lang-perl|Compliance mode enabled, was '3.040'|
 |perl-mime-tools|5.517|5.524|lang-perl|Compliance mode enabled, was '5.524'|
 |perl-module-pluggable|6.3|6.4|lang-perl|Compliance mode enabled, was '6.4'|
 |perl-mozilla-ca|20250602|20261204|lang-perl|Compliance mode enabled, was '20261204'|
@@ -2334,7 +2335,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |recode+32|3.7.14|3.7.17|runtime-optenv32|Compliance mode enabled, was '3.7.17'|
 |redis|8.10.2|8.12.2|app-database|Compliance mode enabled, was '8.12.2'|
 |redsocks2|0.71|test4|app-proxy|Compliance mode enabled, was 'test4'<br>Versions not comparable: `0.71` and `test4`|
-|regex|2026.9.3|2026.12.28|lang-python|Compliance mode enabled, was '2026.12.28'|
+|regex|2026.9.3|2026.12.31|lang-python|Compliance mode enabled, was '2026.12.31'|
 |remmina|1.4.43|1.4.44|app-network|Compliance mode enabled, was '1.4.44'|
 |rencode|1.0.8|1.0.9|lang-python|Compliance mode enabled, was '1.0.9'|
 |renderdoc|1.46|1.47|app-devel|Compliance mode enabled, was '1.47'|
@@ -2352,15 +2353,15 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |rmtfs|1.1.1|1.3|runtime-admin|Compliance mode enabled, was '1.3'|
 |robin-hood-hashing|3.11.4|3.11.5|runtime-common|Compliance mode enabled, was '3.11.5'|
 |rockbox-utility|4.0<br>+final|4.0-final|app-utils|Compliance mode enabled, was '4.0-final'|
-|rocm-amdsmi|10.2|10.4.63580|runtime-rocm|Compliance mode enabled, was '10.4.63580'|
-|rocm-aqlprofile|10.2|10.4.63580|runtime-rocm|Compliance mode enabled, was '10.4.63580'|
+|rocm-amdsmi|10.2|10.4.63620|runtime-rocm|Compliance mode enabled, was '10.4.63620'|
+|rocm-aqlprofile|10.2|10.4.63620|runtime-rocm|Compliance mode enabled, was '10.4.63620'|
 |rocm-bandwidth-test|6.4.3|20250912.42|runtime-rocm|Compliance mode enabled, was '20250912-42'|
-|rocm-clr|10.2|10.4.63580|runtime-rocm|Compliance mode enabled, was '10.4.63580'|
+|rocm-clr|10.2|10.4.63620|runtime-rocm|Compliance mode enabled, was '10.4.63620'|
 |rocm-cmake|10.2|20250912.42|runtime-rocm|Compliance mode enabled, was '20250912-42'|
 |rocm-comgr|10.2|20250912.42|runtime-rocm|Compliance mode enabled, was '20250912-42'|
 |rocm-composable-kernel|10.2|7.14.0|runtime-rocm|Compliance mode enabled, was '7.14.0'<br>Possible downgrade from the current version (10.2 -> 7.14.0)|
-|rocm-core|10.2|10.4.63580|runtime-rocm|Compliance mode enabled, was '10.4.63580'|
-|rocm-cuid|10.2|10.4.63580|runtime-rocm|Compliance mode enabled, was '10.4.63580'|
+|rocm-core|10.2|10.4.63620|runtime-rocm|Compliance mode enabled, was '10.4.63620'|
+|rocm-cuid|10.2|10.4.63620|runtime-rocm|Compliance mode enabled, was '10.4.63620'|
 |rocm-device-libs|10.2|20250912.42|runtime-rocm|Compliance mode enabled, was '20250912-42'|
 |rocm-half|10.2|20250912.42|runtime-rocm|Compliance mode enabled, was '20250912-42'|
 |rocm-hipblas|10.2|7.14.0|runtime-rocm|Compliance mode enabled, was '7.14.0'<br>Possible downgrade from the current version (10.2 -> 7.14.0)|
@@ -2369,7 +2370,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |rocm-hipcub|10.2|7.14.0|runtime-rocm|Compliance mode enabled, was '7.14.0'<br>Possible downgrade from the current version (10.2 -> 7.14.0)|
 |rocm-hipdnn|10.0|20250912.42|runtime-rocm|Compliance mode enabled, was '20250912-42'|
 |rocm-hipfft|10.2|7.14.0|runtime-rocm|Compliance mode enabled, was '7.14.0'<br>Possible downgrade from the current version (10.2 -> 7.14.0)|
-|rocm-hipfile|10.2|10.4.63580|runtime-rocm|Compliance mode enabled, was '10.4.63580'|
+|rocm-hipfile|10.2|10.4.63620|runtime-rocm|Compliance mode enabled, was '10.4.63620'|
 |rocm-hipfort|10.2.0|20250912.42|runtime-rocm|Compliance mode enabled, was '20250912-42'|
 |rocm-hipify|10.2|20250912.42|runtime-rocm|Compliance mode enabled, was '20250912-42'|
 |rocm-hiprand|10.2|7.14.0|runtime-rocm|Compliance mode enabled, was '7.14.0'<br>Possible downgrade from the current version (10.2 -> 7.14.0)|
@@ -2380,28 +2381,28 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |rocm-llvm|10.2|20250912.42|runtime-rocm|Compliance mode enabled, was '20250912-42'|
 |rocm-miopen|10.2|7.14.0|runtime-rocm|Compliance mode enabled, was '7.14.0'<br>Possible downgrade from the current version (10.2 -> 7.14.0)|
 |rocm-origami|10.2|7.14.0|runtime-rocm|Compliance mode enabled, was '7.14.0'<br>Possible downgrade from the current version (10.2 -> 7.14.0)|
-|rocm-rdc|10.0|10.4.63580|runtime-rocm|Compliance mode enabled, was '10.4.63580'|
+|rocm-rdc|10.0|10.4.63620|runtime-rocm|Compliance mode enabled, was '10.4.63620'|
 |rocm-rocblas|10.2|7.14.0|runtime-rocm|Compliance mode enabled, was '7.14.0'<br>Possible downgrade from the current version (10.2 -> 7.14.0)|
-|rocm-rocdecode|10.2|10.4.63580|runtime-rocm|Compliance mode enabled, was '10.4.63580'|
+|rocm-rocdecode|10.2|10.4.63620|runtime-rocm|Compliance mode enabled, was '10.4.63620'|
 |rocm-rocfft|10.2|7.14.0|runtime-rocm|Compliance mode enabled, was '7.14.0'<br>Possible downgrade from the current version (10.2 -> 7.14.0)|
 |rocm-rocjitsu|10.2|20250912.42|runtime-rocm|Compliance mode enabled, was '20250912-42'|
-|rocm-rocjpeg|10.2|10.4.63580|runtime-rocm|Compliance mode enabled, was '10.4.63580'|
+|rocm-rocjpeg|10.2|10.4.63620|runtime-rocm|Compliance mode enabled, was '10.4.63620'|
 |rocm-rocprim|10.2|7.14.0|runtime-rocm|Compliance mode enabled, was '7.14.0'<br>Possible downgrade from the current version (10.2 -> 7.14.0)|
-|rocm-rocprof-trace-decoder|10.2|10.4.63580|runtime-rocm|Compliance mode enabled, was '10.4.63580'|
-|rocm-rocprofiler-register|10.2|10.4.63580|runtime-rocm|Compliance mode enabled, was '10.4.63580'|
-|rocm-rocprofiler-sdk|10.2|10.4.63580|runtime-rocm|Compliance mode enabled, was '10.4.63580'|
+|rocm-rocprof-trace-decoder|10.2|10.4.63620|runtime-rocm|Compliance mode enabled, was '10.4.63620'|
+|rocm-rocprofiler-register|10.2|10.4.63620|runtime-rocm|Compliance mode enabled, was '10.4.63620'|
+|rocm-rocprofiler-sdk|10.2|10.4.63620|runtime-rocm|Compliance mode enabled, was '10.4.63620'|
 |rocm-rocrand|10.2|7.14.0|runtime-rocm|Compliance mode enabled, was '7.14.0'<br>Possible downgrade from the current version (10.2 -> 7.14.0)|
 |rocm-rocroller|10.2|7.14.0|runtime-rocm|Compliance mode enabled, was '7.14.0'<br>Possible downgrade from the current version (10.2 -> 7.14.0)|
-|rocm-rocshmem|10.2|10.4.63580|runtime-rocm|Compliance mode enabled, was '10.4.63580'|
+|rocm-rocshmem|10.2|10.4.63620|runtime-rocm|Compliance mode enabled, was '10.4.63620'|
 |rocm-rocsolver|10.2|7.14.0|runtime-rocm|Compliance mode enabled, was '7.14.0'<br>Possible downgrade from the current version (10.2 -> 7.14.0)|
 |rocm-rocsparse|10.2|7.14.0|runtime-rocm|Compliance mode enabled, was '7.14.0'<br>Possible downgrade from the current version (10.2 -> 7.14.0)|
 |rocm-rocthrust|10.2|7.14.0|runtime-rocm|Compliance mode enabled, was '7.14.0'<br>Possible downgrade from the current version (10.2 -> 7.14.0)|
-|rocm-roctracer|10.2|10.4.63580|runtime-rocm|Compliance mode enabled, was '10.4.63580'|
+|rocm-roctracer|10.2|10.4.63620|runtime-rocm|Compliance mode enabled, was '10.4.63620'|
 |rocm-rvs|7.2.4|20250912.42|runtime-rocm|Compliance mode enabled, was '20250912-42'|
-|rocm-smi-lib|10.2|10.4.63580|runtime-rocm|Compliance mode enabled, was '10.4.63580'|
+|rocm-smi-lib|10.2|10.4.63620|runtime-rocm|Compliance mode enabled, was '10.4.63620'|
 |rocm-transfer-bench|1.71.02|20250912.42|runtime-rocm|Compliance mode enabled, was '20250912-42'|
-|rocminfo|10.2|10.4.63580|runtime-rocm|Compliance mode enabled, was '10.4.63580'|
-|rocr-runtime|10.2|10.4.63580|runtime-rocm|Compliance mode enabled, was '10.4.63580'|
+|rocminfo|10.2|10.4.63620|runtime-rocm|Compliance mode enabled, was '10.4.63620'|
+|rocr-runtime|10.2|10.4.63620|runtime-rocm|Compliance mode enabled, was '10.4.63620'|
 |rocs|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |rootlesskit|3.1.0|3.4.0|app-admin|Compliance mode enabled, was '3.4.0'|
 |ropy|0.2.0~beta|0.8.1|app-utils|Compliance mode enabled, was '0.8.1'|
@@ -2442,7 +2443,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |s-tui|1.3.0|1.5.1|app-utils|Compliance mode enabled, was '1.5.1'|
 |s3fs|2026.7.0|2026.9.0|lang-python|Compliance mode enabled, was '2026.9.0'|
 |s3transfer|0.19.2|0.19.5|lang-python|Compliance mode enabled, was '0.19.5'|
-|sable|26.12.3|26.12.4|app-web|Compliance mode enabled, was '26.12.4'|
+|sable|26.12.3|26.12.5|app-web|Compliance mode enabled, was '26.12.5'|
 |sagemath|10.7|11.0|app-scientific|Compliance mode enabled, was '11.0'|
 |sanlock|3.8.5|5.1.1|app-admin|Compliance mode enabled, was '5.1.1'|
 |sassc|3.6.1|3.6.2|app-devel|Compliance mode enabled, was '3.6.2'|
@@ -2493,6 +2494,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |shaderc|2026.4|2026.5|app-devel|Compliance mode enabled, was '2026.5'|
 |shadow|4.19.4|4.21.1|app-admin|Compliance mode enabled, was '4.21.1'|
 |shapelib|1.5.0|1.6.3|runtime-imaging|Compliance mode enabled, was '1.6.3'|
+|shh|2026.3.8|2026.12.27|app-utils|Compliance mode enabled, was '2026.12.27'|
 |shotcut|26.6.25|26.12.26|app-creativity|Compliance mode enabled, was '26.12.26'|
 |shtab|1.12.1|1.14.2|lang-python|Compliance mode enabled, was '1.14.2'|
 |siege|4.0.7|4.2.2|app-network|Compliance mode enabled, was '4.2.2'|
@@ -2514,7 +2516,6 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |sleepy-launcher|1.9.3|1.9.4|app-games|Compliance mode enabled, was '1.9.4'|
 |slick-greeter|2.2.2|2.2.15|desktop-displaymanagers|Compliance mode enabled, was '2.2.15'|
 |slirp4netns|1.2.2|1.3.8|app-admin|Compliance mode enabled, was '1.3.8'|
-|slop|7.6|7.7|app-utils|Compliance mode enabled, was '7.7'|
 |slurm|0.4.4|0.5.1|app-network|Compliance mode enabled, was '0.5.1'|
 |smartcardauth-trinity|14.1.6|14.1.7|desktop-trinity|Compliance mode enabled, was '14.1.7'|
 |smartdns|46.1|48.5|app-network|Compliance mode enabled, was '48.5'|
@@ -2597,7 +2598,6 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |streamlink|8.4.0|8.7.0|app-multimedia|Compliance mode enabled, was '8.7.0'|
 |strongswan|6.0.3|6.2.0|app-network|Compliance mode enabled, was '6.2.0'|
 |stunnel|5.73|5.83|app-network|Compliance mode enabled, was '5.83'|
-|subtitleripper|0.3-4|0.3|app-multimedia|Possible downgrade from the current version (0.3-4 -> 0.3)|
 |subversion|1.14.5|1.15.0|app-vcs|Compliance mode enabled, was '1.15.0'|
 |suil|0.10.20|0.10.22|runtime-multimedia|Compliance mode enabled, was '0.10.22'|
 |suitesparse|7.6.1|7.14.1|runtime-scientific|Compliance mode enabled, was '7.14.1'|
@@ -2608,6 +2608,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |supertux|0.7.0|0.7.0.2|app-games|Compliance mode enabled, was '0.7.0.2'|
 |surge|0.13.1|1.3.2|app-network|Compliance mode enabled, was '1.3.2'|
 |svgpart|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
+|swappy|1.8.0|1.9.0|app-utils|Compliance mode enabled, was '1.9.0'|
 |swayfx|0.6.1|0.6.2|desktop-wm|Compliance mode enabled, was '0.6.2'|
 |sweeper|26.08.3|26.12.0|desktop-kde|Compliance mode enabled, was '26.12.0'|
 |swig|4.4.1|4.5.1|app-devel|Compliance mode enabled, was '4.5.1'|
@@ -2800,7 +2801,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |usage|2.10.0|7.8.0|app-utils|Compliance mode enabled, was '7.8.0'|
 |usb-modeswitch|2.6.2<br>+data20251207|2.6.3|app-utils|Compliance mode enabled, was '2.6.3'|
 |usbutils|019|020|app-utils|Compliance mode enabled, was '020'|
-|utfcpp|3.2.1|5.0.1|runtime-common|Compliance mode enabled, was '5.0.1'|
+|utfcpp|3.2.1|5.0.2|runtime-common|Compliance mode enabled, was '5.0.2'|
 |uthash|2.1.0|2.4.0|runtime-common|Compliance mode enabled, was '2.4.0'|
 |util-linux|2.42.3|2.42.4|app-utils|Compliance mode enabled, was '2.42.4'|
 |util-linux+32|2.42.3|2.42.4|runtime-optenv32|Compliance mode enabled, was '2.42.4'|
